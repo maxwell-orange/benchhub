@@ -3,27 +3,25 @@
   <img alt="BenchHub · AI 评测中文社区" src="assets/cover-zh.svg" width="100%">
 </picture></a></p>
 
-<table align="center">
-  <tr>
-    <td align="center" width="50%"><a href="https://benchhub.wiki/"><strong>进入官网 ↗</strong></a><br><sub>BenchHub · 查基准、比成绩</sub></td>
-    <td align="center" width="50%"><a href="https://maxwell-orange.github.io/Easy-Bench/"><strong>AI 评测教学 ↗</strong></a><br><sub>Easy Bench · 从零学评测</sub></td>
-  </tr>
-</table>
+<p align="center"><a href="https://benchhub.wiki/"><img src="assets/site-zh.svg" width="50%" alt="进入 BenchHub 官网"></a><a href="https://maxwell-orange.github.io/Easy-Bench/"><img src="assets/learn-zh.svg" width="50%" alt="AI 评测教学 · Easy Bench"></a></p>
 
 <p align="center">
-  <a href="https://benchhub.wiki/explore"><strong>基准检索</strong></a> ·
-  <a href="https://benchhub.wiki/reports">评测报告</a> ·
-  <a href="https://benchhub.wiki/news/">评测资讯</a> ·
-  <a href="https://benchhub.wiki/compare">模型对比</a> ·
-  <a href="https://github.com/maxwell-orange/benchhub/issues/new/choose"><strong>我要投稿</strong></a> ·
-  <a href="README_EN.md">English</a>
+  <a href="https://benchhub.wiki/explore" title="基准检索">基准</a> ·
+  <a href="https://benchhub.wiki/reports" title="评测报告">报告</a> ·
+  <a href="https://benchhub.wiki/news/" title="评测资讯">资讯</a> ·
+  <a href="https://benchhub.wiki/compare" title="模型对比">对比</a> ·
+  <a href="https://github.com/maxwell-orange/benchhub/issues/new/choose" title="我要投稿">投稿</a> ·
+  <a href="README_EN.md" title="English">English</a>
 </p>
 
-**读懂一项评测，先找到分数所在的那张表。** BenchHub 帮你查找基准、对照不同模型的成绩，再回到原始报告核对版本、工具和测试条件。
+<p align="center">
+  <strong>2,746</strong> 基准系列 · <strong>3,016</strong> 报告 · <strong>33,811</strong> 成绩<br>
+  <sub><a href="https://benchhub.wiki/overview">收录快照 · 2026 年 12 月 25 日</a></sub>
+</p>
 
-> 2026 年 12 月 25 日的[收录快照](https://benchhub.wiki/overview)　 **2,746** 个基准系列 · **[3,016 份评测报告](https://benchhub.wiki/reports)** · **33,811** 条成绩
+**比较模型成绩，先看原表。** 用 BenchHub 找到每个分数的出处，核对基准版本、工具和测试条件。
 
-官网评测内容需登录、确认年满 18 岁并接受用户协议。在这里阅读方法、查看示例和运行校验工具，无需 BenchHub 账号。
+官网评测内容需登录、确认年满 18 岁并接受用户协议。阅读本仓库、运行校验工具无需账号。
 
 ## 你想查什么？
 

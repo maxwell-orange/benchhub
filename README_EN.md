@@ -3,25 +3,23 @@
   <img alt="BenchHub · AI Evaluation Community" src="assets/cover-en.svg" width="100%">
 </picture></a></p>
 
-<table align="center">
-  <tr>
-    <td align="center" width="50%"><a href="https://benchhub.wiki/"><strong>Main site ↗</strong></a><br><sub>Compare models on BenchHub</sub></td>
-    <td align="center" width="50%"><a href="https://maxwell-orange.github.io/Easy-Bench/"><strong>AI tutorials ↗</strong></a><br><sub>Easy Bench lessons in Chinese</sub></td>
-  </tr>
-</table>
+<p align="center"><a href="https://benchhub.wiki/"><img src="assets/site-en.svg" width="50%" alt="Visit the BenchHub website"></a><a href="https://maxwell-orange.github.io/Easy-Bench/"><img src="assets/learn-en.svg" width="50%" alt="AI evaluation tutorials in Chinese · Easy Bench"></a></p>
 
 <p align="center">
-  <a href="https://benchhub.wiki/explore"><strong>Benchmarks</strong></a> ·
-  <a href="https://benchhub.wiki/reports">Reports</a> ·
-  <a href="https://benchhub.wiki/news/">News</a> ·
-  <a href="https://benchhub.wiki/compare">Compare</a> ·
-  <a href="https://github.com/maxwell-orange/benchhub/issues/new/choose"><strong>Submit</strong></a> ·
-  <a href="README.md">简体中文</a>
+  <a href="https://benchhub.wiki/explore" title="Explore benchmarks">Explore</a> ·
+  <a href="https://benchhub.wiki/reports" title="Evaluation reports">Reports</a> ·
+  <a href="https://benchhub.wiki/news/" title="Evaluation news">News</a> ·
+  <a href="https://benchhub.wiki/compare" title="Compare models">Compare</a> ·
+  <a href="https://github.com/maxwell-orange/benchhub/issues/new/choose" title="Submit a contribution">Submit</a> ·
+  <a href="README.md" title="简体中文">中文</a>
 </p>
 
-**Trace a score to its original table.** BenchHub helps Chinese-speaking readers find AI benchmarks, compare model results and check the exact version, tools and test conditions behind each number.
+<p align="center">
+  <strong>2,746</strong>&nbsp;families · <strong>3,016</strong>&nbsp;reports · <strong>33,811</strong>&nbsp;scores<br>
+  <sub><a href="https://benchhub.wiki/overview">Catalog snapshot · 25 Dec 2026</a></sub>
+</p>
 
-> [Catalog snapshot](https://benchhub.wiki/overview) · 25 Dec 2026　 **2,746** benchmark families · **[3,016 evaluation reports](https://benchhub.wiki/reports)** · **33,811** scores
+**Trace a score to its original table.** Compare models and check the benchmark version, tools and test conditions behind each score.
 
 The evaluation site requires sign-in, confirmation that you are 18 or older and acceptance of the user agreement. You can read this repository and run the tools without a BenchHub account.
 

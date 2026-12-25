@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="126" viewBox="0 -5 420 126" role="img" aria-labelledby="title">
+  <title id="title">AI 评测教学，跟着 Easy Bench 从零开始学评测</title>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "PingFang SC", sans-serif }
+    .compact { display: none }
+    @media (max-width: 319px) {
+      .wide { display: none }
+      .compact { display: inline }
+    }
+  </style>
+  <defs>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r=".85" fill="#79594c"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset="1" stop-color="white" stop-opacity=".28"/>
+    </linearGradient>
+    <mask id="mask"><rect x="280" y="3" width="122" height="110" fill="url(#fade)"/></mask>
+    <g id="icon" fill="none" stroke="#db3916" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M2 5Q8 3 15 7V26Q9 22 2 24ZM28 5Q22 3 15 7V26Q21 22 28 24Z"/>
+      <path d="M6 10Q9 9.8 11 11M6 15Q9 14.8 11 16M19 11Q21 9.8 24 10M19 16Q21 14.8 24 15"/>
+    </g>
+    <path id="arrow" d="M-6 6 6-6M-5-6H6V5" fill="none" stroke="#251c17" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+  <g transform="translate(8 0)">
+    <rect x=".6" y="-4.4" width="410.8" height="124.8" rx="15" fill="#fff6ed" stroke="#f4d9c6" stroke-width="1.2"/>
+    <g class="wide">
+      <rect x="280" y="3" width="122" height="110" fill="url(#dots)" mask="url(#mask)"/>
+      <rect x="25" y="32" width="52" height="52" rx="15" fill="#ffe6d5"/>
+      <use href="#icon" transform="translate(36 43)"/>
+      <text x="94" y="53" fill="#251c17" font-size="21" font-weight="700">AI 评测教学</text>
+      <text x="94" y="78" fill="#79594c" font-size="14">Easy Bench · 从零开始学评测</text>
+      <circle cx="370" cy="58" r="18" fill="#fff6ed" stroke="#251c17" stroke-opacity=".24"/>
+      <use href="#arrow" transform="translate(370 58)"/>
+    </g>
+    <g class="compact">
+      <use href="#icon" transform="translate(32 35.5) scale(1.5)"/>
+      <text x="95" y="72" fill="#251c17" font-size="39" font-weight="700">AI 评测教学</text>
+      <use href="#arrow" transform="translate(360 58) scale(1.9)"/>
+    </g>
+  </g>
+</svg>
