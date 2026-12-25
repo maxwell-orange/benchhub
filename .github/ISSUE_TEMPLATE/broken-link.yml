@@ -14,6 +14,8 @@ body:
         **GitHub name, text and attachments may be public. No guarantee of inclusion.** No personal email, account details, secrets, private reports, datasets, restricted questions or unauthorized material. Use public sources with versions or sanitized site links marked sign-in required. No BenchHub account needed. For sensitive issues use [private contact](https://benchhub.wiki/contact).
 
         先读[贡献规则 / Contribution terms](https://github.com/maxwell-orange/benchhub/blob/main/CONTRIBUTING.md)。仅对自有原创部分授予核验、必要编辑和翻译、展示、归档、版本保存及官网与社区同步所需的非独占许可。保留原权利，事实和链接不转让第三方权利。You retain rights and grant limited non-exclusive permission for review, editing, translation, display, archiving and site/community synchronization of your original work only. No third-party rights transfer.
+
+        请确认你有权按[仓库许可](https://github.com/maxwell-orange/benchhub/blob/main/LICENSE.md)提供所提交的内容。另有有效协议时依其约定。[GitHub 条款 D.6](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service)适用。 Confirm that you can contribute under the [repository license](https://github.com/maxwell-orange/benchhub/blob/main/LICENSE.md), subject to any overriding agreement.
   - type: checkboxes
     id: adult
     attributes:

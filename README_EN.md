@@ -8,6 +8,7 @@
   <a href="https://benchhub.wiki/reports">Reports</a> ·
   <a href="https://benchhub.wiki/news/">News</a> ·
   <a href="https://benchhub.wiki/compare">Compare</a> ·
+  <a href="https://github.com/maxwell-orange/benchhub/issues/new/choose"><strong>Submit</strong></a> ·
   <a href="README.md">简体中文</a>
 </p>
 
@@ -49,9 +50,9 @@ A public source, an exact version and a table reference help reviewers reproduce
 | Model or report | Full model ID, publication date and primary source | [Model](examples/model.json) · [Report](examples/report.json) |
 | Score or correction | Table, row, column, metric, units and conditions | [Score](examples/score.json) · [Review process](docs/report-review.md) |
 
-[Submission requirements and examples](CONTRIBUTING.md) · [Fields](docs/submission.md) · [FAQ](docs/faq.md)
+**[Choose a form](https://github.com/maxwell-orange/benchhub/issues/new/choose)** · [Submission requirements and examples](CONTRIBUTING.md) · [Fields](docs/submission.md) · [FAQ](docs/faq.md)
 
-Public submissions require a GitHub account and are limited to people aged 18 or older. Submissions have not opened yet. Use [private contact](https://benchhub.wiki/contact) for account, privacy, rights or [security concerns](SECURITY.md). Keep personal details and saved-item files out of public issues.
+Public submissions require a GitHub account and are limited to people aged 18 or older. All ten forms are open. Submissions are public and reviewed manually before inclusion. Use [private contact](https://benchhub.wiki/contact) for account, privacy, rights or [security concerns](SECURITY.md). Keep personal details and saved-item files out of public issues.
 
 ### Check a file locally
 
@@ -67,7 +68,7 @@ python tools/validate-submission.py examples/score.json
 
 - **Methods**　[Overview](docs/methodology.md) · [Benchmarks](docs/benchmark-inclusion.md) · [Models](docs/model-inclusion.md) · [Recent activity](docs/ranking-principles.md) · [Sources](docs/data-sources.md)
 - **Policies**　[Policy center](https://benchhub.wiki/policies/) · [Terms](https://benchhub.wiki/terms) · [Privacy](https://benchhub.wiki/privacy) · [Contributions](https://benchhub.wiki/policies/community/) · [Conduct](CODE_OF_CONDUCT.md)
-- **Rights**　The [limited license draft](LICENSE_EN.md) is pending. Third-party rights remain with their holders. [Notices](NOTICE.md) · [Data use](DATA-POLICY.md) · [Brand](TRADEMARK.md)
+- **Rights**　The [Limited Use License v1.0](LICENSE_EN.md) applies to the specified community files to the extent owned. Third-party rights remain with their holders. [Notices](NOTICE.md) · [Data use](DATA-POLICY.md) · [Brand](TRADEMARK.md)
 - **Updates**　[Site updates](https://benchhub.wiki/updates) · [Community changes](CHANGELOG.md) · [Roadmap](ROADMAP.md)
 
 ---

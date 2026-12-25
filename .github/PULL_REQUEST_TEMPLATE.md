@@ -4,6 +4,9 @@
 
 **Submissions are for adults aged 18 or older, including corrections and vendor submissions.** Confirm personally or stop here. Omit birth dates and identity documents. Unconfirmed submissions will be declined. Guardians may report privately without registering. Backup contact maxwellsyc@gmail.com.
 
+
+请确认你有权按[仓库许可](https://github.com/maxwell-orange/benchhub/blob/main/LICENSE.md)提供所提交的内容。另有有效协议时依其约定。[GitHub 条款 D.6](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service)适用。 Confirm that you can contribute under the [repository license](https://github.com/maxwell-orange/benchhub/blob/main/LICENSE.md), subject to any overriding agreement.
+
 - [ ] 我确认本人已年满 18 周岁 / I confirm I am at least 18 years old.
 
 **公开提醒**　GitHub 名称、正文、附件和 Git 作者信息可能公开。不要提交个人信息、密钥、账号资料、未发布报告、完整数据、受限题目或未经许可材料。敏感问题请用[私密联系](https://benchhub.wiki/contact)。

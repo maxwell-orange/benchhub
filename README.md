@@ -8,6 +8,7 @@
   <a href="https://benchhub.wiki/reports">评测报告</a> ·
   <a href="https://benchhub.wiki/news/">评测资讯</a> ·
   <a href="https://benchhub.wiki/compare">模型对比</a> ·
+  <a href="https://github.com/maxwell-orange/benchhub/issues/new/choose"><strong>我要投稿</strong></a> ·
   <a href="README_EN.md">English</a>
 </p>
 
@@ -49,9 +50,9 @@
 | 模型或报告 | 完整型号、发布日期和原文 | [模型](examples/model.json) · [报告](examples/report.json) |
 | 成绩或纠错 | 表号、行列、指标、单位和测试条件 | [成绩](examples/score.json) · [复核流程](docs/report-review.md) |
 
-[十类投稿要求与示例](CONTRIBUTING.md) · [字段规范](docs/submission.md) · [常见问题](docs/faq.md)
+**[选择投稿表单](https://github.com/maxwell-orange/benchhub/issues/new/choose)** · [十类投稿要求与示例](CONTRIBUTING.md) · [字段规范](docs/submission.md) · [常见问题](docs/faq.md)
 
-公开投稿限年满 18 周岁者，需登录 GitHub。投稿通道待开放，当前可先准备材料。账号、隐私、授权或[安全问题](SECURITY.md)请用[私密联系](https://benchhub.wiki/contact)，请勿在 Issue 中上传个人资料或收藏文件。
+公开投稿限年满 18 周岁者，需登录 GitHub。十类表单均已开放。内容公开，收录前由维护者人工核实。账号、隐私、授权或[安全问题](SECURITY.md)请用[私密联系](https://benchhub.wiki/contact)，请勿在 Issue 中上传个人资料或收藏文件。
 
 ### 本地校验
 
@@ -67,7 +68,7 @@ python tools/validate-submission.py examples/score.json
 
 - **收录方法**　[方法总览](docs/methodology.md) · [基准版本](docs/benchmark-inclusion.md) · [型号与重点](docs/model-inclusion.md) · [近期热门](docs/ranking-principles.md) · [资料来源](docs/data-sources.md)
 - **使用规则**　[政策中心](https://benchhub.wiki/policies/) · [用户协议](https://benchhub.wiki/terms) · [隐私政策](https://benchhub.wiki/privacy) · [社区贡献规则](https://benchhub.wiki/policies/community/) · [行为准则](CODE_OF_CONDUCT.md)
-- **版权与品牌**　[有限许可草案](LICENSE.md)尚未生效，第三方材料各依原许可。[来源说明](NOTICE.md) · [数据使用](DATA-POLICY.md) · [品牌规范](TRADEMARK.md)
+- **版权与品牌**　[有限使用许可 1.0](LICENSE.md)适用于指定社区版本的自有部分。第三方材料各依原许可。[来源说明](NOTICE.md) · [数据使用](DATA-POLICY.md) · [品牌规范](TRADEMARK.md)
 - **项目进展**　[网站维护记录](https://benchhub.wiki/updates) · [社区变更](CHANGELOG.md) · [后续方向](ROADMAP.md)
 
 ---

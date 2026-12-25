@@ -1,10 +1,10 @@
 # 版权与来源 · Copyright and notices
 
-**候选版本，许可未生效。** BenchHub 为项目名。各作者和其他权利人保留相应权利。独立运营者公开署名为 maxwell，Agnes 仅提供支持。按文件与版本核实创作、授权及许可人后，方可按公告范围许可。引用请标明题名、路径、版本和原链接。详见[拟议许可](LICENSE.md)。
+**社区版 1.0 · 2026 年 12 月 25 日（香港时间）** BenchHub 为项目名。各作者和其他权利人保留相应权利。独立运营者公开署名为 maxwell，Agnes 仅提供支持。本版仅覆盖[版本清单](CHANGELOG.md)所列文件中许可人有权许可的部分。引用请标明题名、路径、版本和原链接。详见[有限使用许可 1.0](LICENSE.md)。
 
 ## 实际分发范围
 
-| 路径 | 来源、用途和拟议规则 |
+| 路径 | 来源、用途和适用规则 |
 | --- | --- |
 | 根目录 Markdown、docs/ 方法及 tools/README.md | 为社区编写的说明和条款。方法依据项目规则重新表述。适用通用条款 |
 | assets/cover-*.svg | BenchHub 项目标识与原创曲线图形，用于中英文社区首页。标识的使用参见[品牌规范](TRADEMARK.md) |
@@ -25,4 +25,4 @@
 
 来源勘误、署名、使用许可及权利请求请走[私密联系](https://benchhub.wiki/contact)。
 
-Public credit and private requests · maxwell, individual operator. Agnes provides support only. Backup contact maxwellsyc@gmail.com. The draft covers documented rights only. Third-party works retain their respective licenses and exceptions.
+Public credit and private requests · maxwell, individual operator. Agnes provides support only. Backup contact maxwellsyc@gmail.com. Version 1.0 covers documented rights only. Third-party works retain their respective licenses and exceptions.

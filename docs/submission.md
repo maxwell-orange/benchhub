@@ -1,16 +1,18 @@
 # 投稿字段 1.0 · Submission format
 
-**适用范围**　可选的离线准备格式。最近复核于 2026-12-25。公开投稿暂未开放。开放后，Issue 表单可直接用中英文填写，无需上传 JSON。按[贡献规则](../CONTRIBUTING.md)只提供公开且必要的材料。
+**适用范围**　可选的离线准备格式。最近复核于 2026-12-25。[十类投稿表单](https://github.com/maxwell-orange/benchhub/issues/new/choose)可直接用中英文填写，无需上传 JSON。按[贡献规则](../CONTRIBUTING.md)只提供公开且必要的材料。
 
 仅限年满 18 周岁并单独确认者投稿。年龄确认留在投稿入口，JSON 中不填年龄、生日、证件或账号。
 
 ## 十类材料清单 · What to prepare
 
-以下仅供准备。示例均为虚构。仅限年满 18 周岁且有权公开相关材料者在通道开放后投稿。
+示例均为虚构。仅限年满 18 周岁且有权公开相关材料者投稿。请勿提交私人材料。
 
-Submissions are closed. Examples are fictional. When submissions open, contributors must be 18 or older and have permission to share.
+All [ten forms](https://github.com/maxwell-orange/benchhub/issues/new/choose) are open. Examples are fictional. Contributors must be 18 or older and have permission to share.
 
 ### Benchmark
+
+[填写表单 / Open form](https://github.com/maxwell-orange/benchhub/issues/new?template=new-benchmark.yml)
 
 **推荐基准**　基准名称、版本、测什么、原始链接及访问条件。
 
@@ -20,6 +22,8 @@ Name, version, task, original URL and access conditions.
 
 ### Model
 
+[填写表单 / Open form](https://github.com/maxwell-orange/benchhub/issues/new?template=new-model.yml)
+
 **推荐模型**　厂商、官方型号、发布日期和官方来源。注明具体快照或预览版，日期不确定时说明原因。
 
 Provider, official model ID, release date and source. Identify the snapshot or preview and flag uncertain dates.
@@ -27,6 +31,8 @@ Provider, official model ID, release date and source. Identify the snapshot or p
 [查看示例 · Example](../examples/model.json)
 
 ### Report
+
+[填写表单 / Open form](https://github.com/maxwell-orange/benchhub/issues/new?template=new-report.yml)
 
 **推荐报告**　标题、发布方、原始链接和表号或章节。修订版请标明版本。
 
@@ -36,6 +42,8 @@ Title, publisher, original URL and table or section. Identify the revision.
 
 ### Score
 
+[填写表单 / Open form](https://github.com/maxwell-orange/benchhub/issues/new?template=new-score.yml)
+
 **补充成绩**　基准及版本、准确型号、指标、数值、单位和优劣方向。写明原表行列、来源链接和评测设置。分开记录不同条件，保留零分。
 
 Benchmark and version, model, metric, value, unit and direction. Include the URL, table cell and settings. Keep zero and separate different conditions.
@@ -43,6 +51,8 @@ Benchmark and version, model, metric, value, unit and direction. Include the URL
 [查看示例 · Example](../examples/score.json)
 
 ### Leaderboard
+
+[填写表单 / Open form](https://github.com/maxwell-orange/benchhub/issues/new?template=new-leaderboard.yml)
 
 **推荐榜单**　榜单名称、维护机构、原始网址、覆盖范围和计分规则。可补充更新频率。
 
@@ -52,11 +62,15 @@ Name, organizer, original URL, scope and scoring rules. Include update frequency
 
 ### News tip
 
+[填写表单 / Open form](https://github.com/maxwell-orange/benchhub/issues/new?template=new-news.yml)
+
 **推荐资讯**　给出标题、首发链接、发生了什么，以及它与评测的关系。只概述可核实的事实。
 
 Title, primary URL, event and relevance to evaluation. Summarize verifiable facts in your own words.
 
 ### Correction
+
+[填写表单 / Open form](https://github.com/maxwell-orange/benchhub/issues/new?template=data-correction.yml)
 
 **提交纠错**　注明公开依据、版本、错误位置和修改建议。例如，原表按比例记录 0.84，页面误写为 0.84%，应显示 84%。
 
@@ -64,17 +78,23 @@ Give a public reference, version, location and proposed change. For example, a r
 
 ### Broken link
 
+[填写表单 / Open form](https://github.com/maxwell-orange/benchhub/issues/new?template=broken-link.yml)
+
 **链接失效**　记录去掉私人参数的路径、发现时间和时区、实际现象。请区分登录提示、页面迁移、地区限制和链接失效。
 
 Clean path, time with zone and observed behavior. Distinguish a sign-in prompt, move or regional limit from a dead link.
 
 ### Bug report
 
+[填写表单 / Open form](https://github.com/maxwell-orange/benchhub/issues/new?template=bug-report.yml)
+
 **反馈故障**　说明页面、复现步骤、预期和实际结果、设备及浏览器。遇到账号或安全问题，请用私密联系。
 
 Page, steps, expected and actual results, device and browser. Report account or security concerns privately.
 
 ### Feature
+
+[填写表单 / Open form](https://github.com/maxwell-orange/benchhub/issues/new?template=feature-request.yml)
 
 **功能建议**　说明使用场景、遇到的困难和期望的结果。例如，希望在对比页按评测条件筛选。
 
@@ -84,7 +104,7 @@ Describe the task, obstacle and desired outcome. For example, filter comparisons
 
 ## 离线格式 · Offline format
 
-一个 UTF-8 JSON 文件写一条对象记录。每类均需 `schema_version` 为字符串 `"1.0"`、`kind` 为对应小写类型、`source_url` 为无账号、端口、查询串或片段的公开 HTTPS 原始链接。路径按 URL 编码，不能包含临时令牌。若证据只能通过带参数链接定位，请先去敏，待通道开放后使用表单。可选布尔值 `synthetic` 标记虚构示例。不要把下列样例当成真实线索提交。
+一个 UTF-8 JSON 文件写一条对象记录。每类均需 `schema_version` 为字符串 `"1.0"`、`kind` 为对应小写类型、`source_url` 为无账号、端口、查询串或片段的公开 HTTPS 原始链接。路径按 URL 编码，不能包含临时令牌。若证据只能通过带参数链接定位，请先去敏，再使用表单。可选布尔值 `synthetic` 标记虚构示例。不要把下列样例当成真实线索提交。
 
 ## 五种记录
 

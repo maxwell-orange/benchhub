@@ -20,8 +20,8 @@ python -B -m unittest discover -s tests -v
 
 使用 [2020-12](https://json-schema.org/draft/2020-12) 格式的[五类定义](../docs/submission.md)。脚本只实现这些固定定义需要的检查，额外检查来源位置是否只有标点或未知占位，并核对日期、数值表示范围、重复键、文本控制字符、网址结构与同批重复。它无法判断链接是否公开可达、是否夹有敏感信息、单位是否忠于原表或作者是否授权。不要运行投稿附带的脚本。
 
-拟议[工具许可](../LICENSE.md)第 4 条限投稿和改进所需的下载、本地运行、测试、必要调整与向本项目提交补丁。托管及其他分发请先核实书面授权。
+[有限使用许可](../LICENSE.md)第 4 条限投稿和改进所需的下载、本地运行、测试、必要调整与向本项目提交补丁。托管及其他分发请先核实书面授权。
 
-Use Python 3.10+ with its standard library. Run from this repository with explicit local files up to 64 KiB each. No network requests or changes to inputs. Exit 0 means valid structure, 1 invalid content and 2 missing or unreadable input. Verify the original report separately. See [proposed permissions](../LICENSE_EN.md).
+Use Python 3.10+ with its standard library. Run from this repository with explicit local files up to 64 KiB each. No network requests or changes to inputs. Exit 0 means valid structure, 1 invalid content and 2 missing or unreadable input. Verify the original report separately. See [tool permissions under version 1.0](../LICENSE_EN.md).
 
 Optional preflight · only submitters aged 18 or older who personally agree should put `--for-submission --confirm-18` before file names. A missing confirmation in this mode returns 2 before opening input. Ordinary study requires no declaration. This local check neither verifies nor records age. Confirm separately when submitting.
