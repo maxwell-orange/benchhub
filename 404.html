@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'; style-src 'sha256-TM+PQD+4jIWBBZN/UJ47S4tRVbuE3weR6K312DtTN/g='; script-src 'sha256-/vUKvnlC5GEMObAZeb9TRAPGOocN+d3ZjP/z5U4gAP8='">
+<title>BenchHub · 旧链接已变更</title>
+<style>:root{color-scheme:light dark;--ink:#1c1d1c;--soft:#535752;--minor:#696c67;--red:#ed3915;--strong:#be3213;--paper:#fff6e9;--bg:#f6f5f1;--card:#fff;--line:#deded7;--target:#fff;--focus:#176fad}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.72 "Segoe UI","Microsoft YaHei","PingFang SC",system-ui,sans-serif;overflow-wrap:anywhere}
+main,header,footer{width:min(1080px,91%);margin:auto}
+header,footer,.actions,.batch,.steps,.cap,.origin,a.button{display:flex;align-items:center}
+header,footer,.batch{justify-content:space-between}
+header{padding:32px 0}
+.brand{width:165px;max-width:46%}
+.origin{gap:10px;color:var(--soft);font-size:14px;font-weight:500}
+.origin span{opacity:.5}
+.origin i{height:7px;width:7px;border-radius:50%;background:var(--red)}
+.intro,.card,aside{background:var(--card);border-radius:22px;border:1px solid var(--line);overflow:hidden;min-width:0}
+.intro{isolation:isolate;background:var(--paper);position:relative;padding:clamp(32px,4.4vw,55px) clamp(30px,4.2vw,50px);border-color:color-mix(in srgb,var(--red) 13%,var(--paper))}
+.wave{width:65%;height:100%;position:absolute;top:0;right:-5%;z-index:-1}
+.kicker{font:600 13px/1.4 Consolas,monospace;letter-spacing:.115em;color:var(--strong);display:flex;align-items:center;gap:10px}
+.kicker:before{content:"";height:2px;width:26px;background:var(--red)}
+h1,h2,h3,p{margin:0}
+h1,h2{line-height:1.3;letter-spacing:-.034em}
+h1{font-size:clamp(32px,4.5vw,54px);margin:14px 0 12px}
+h1 span,.cap{color:var(--strong)}
+h2{font-size:25px;margin:14px 0 10px}
+p{color:var(--soft)}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start;margin:20px 0 30px}
+.card,aside{padding:clamp(24px,3.1vw,36px);border-radius:18px}
+.cap{font-size:13px;line-height:22px;font-weight:600;gap:8px}
+.cap svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round}
+aside .cap{color:var(--soft)}
+.actions,.batch,.steps{flex-wrap:wrap;gap:10px}
+.actions{margin-top:23px}
+button,.button{display:inline-flex;align-items:center;justify-content:center;line-height:1.4;font-family:inherit;font-size:15px;font-weight:600;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:10px 20px;min-height:46px;cursor:pointer;text-decoration:none}
+a.button{gap:14px;line-height:1.4}
+.button{background:var(--ink);color:var(--card);border-color:transparent}
+.destination{background:var(--strong);color:var(--target)}
+.destination span{font-size:18px}
+button:disabled{opacity:.45;cursor:default}
+button:not(:disabled):hover,.destination:hover{filter:brightness(.92)}
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.note{font-size:13px;line-height:1.6;color:var(--minor);border-top:1px solid var(--line);margin-top:24px;padding-top:15px}
+#status:not(:empty){margin-top:18px;padding:12px 15px;background:var(--paper);border-radius:10px;font-size:14px}
+.batch{margin-top:20px}
+.steps button{font-size:13px;padding:9px;min-height:40px}
+#ids{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 12px 12px 54px;max-height:200px;overflow:auto;font:14px/1.85 Consolas,monospace}
+#part{font-size:15px}
+#note{padding:0;margin-top:8px;border:0}
+footer{padding:20px 0 35px;border-top:1px solid var(--line);gap:16px;flex-wrap:wrap;font-size:13px}
+footer nav{display:flex;gap:18px;flex-wrap:wrap}
+footer p{color:var(--minor);font-size:12px;text-align:right}
+footer a{color:var(--soft);text-decoration:none}
+footer a:hover{text-decoration:underline;color:var(--strong)}
+@media(prefers-color-scheme:dark){
+:root{--ink:#f9f8f3;--soft:#d0d0cb;--minor:#afafa9;--red:#ff7150;--strong:#ff8060;--bg:#121416;--paper:#1e1e1f;--card:#1c1f22;--line:#363b3e;--target:#201510;--focus:#7ac1ff}}
+@media(max-width:980px){.wave{right:-14%;width:63%;opacity:.87}footer p{text-align:left}}
+@media(max-width:790px){
+header{padding:24px 0}.brand{width:142px}.origin{gap:6px;font-size:12px}
+.cards{grid-template-columns:1fr;gap:14px;margin:14px 0 22px}.intro{padding:28px 25px 95px}
+.wave{top:auto;bottom:-14px;width:85%;height:118px;right:-6%}
+.hello p:not(.kicker){max-width:485px}.kicker{font-size:12px}
+h1{font-size:clamp(28px,7vw,40px);margin:12px 0 9px}h2{font-size:22px;margin:10px 0 7px}
+body{font-size:15px}.intro,.card,aside{border-radius:16px}footer nav{gap:9px 15px}footer p{text-align:left}
+.actions{margin-top:17px}.note{margin-top:18px;padding-top:12px}}
+@media(max-width:500px){.brand{width:124px}.origin{font-size:11px}.card,aside{padding:21px}.button{width:100%}.hello br{display:none}.intro{padding:23px 20px 87px}.wave{width:105%;height:101px;bottom:-11px}.origin i{display:none}}
+@media(max-width:330px){.brand{width:98px}.origin{font-size:10px;gap:4px}.card,aside{padding:16px}.button{padding-inline:9px}}</style>
+</head>
+<body>
+<header>
+  <svg class="brand" role="img" aria-label="BenchHub" viewBox="0 0 808 132"><g transform="translate(0 0) scale(1)"><g fill="var(--red)">
+<g transform="translate(3 6) scale(1.245)">
+<g transform="rotate(-16 50 50)">
+<path fill-rule="evenodd" d="M0 50A50 50 0 0 1 50 0H53C78.6 0 93.7 11.4 93.7 28C93.7 38.5 87.2 46 76.5 49.3C89.7 52.1 97.4 59 97.4 70.3C97.4 88.6 78.6 100 53 100H50A50 50 0 0 1 0 50ZM26 28.5H67V42.5H26ZM26 57.5H67V71.5H26Z"/>
+</g>
+</g>
+</g>
+<g transform="translate(173 15.3) scale(.998 1)">
+<g fill="currentColor">
+<g transform="translate(0 0)">
+<path fill-rule="evenodd" d="M0 0H43C67 0 78 9.7 78 25.5C78 36.7 71.7 44.3 63 47.3C74.2 50.2 81.4 58.4 81.4 71.4C81.4 88.7 68.1 100 46 100H0Z M20.5 16.9V40.7H41.9C52 40.7 57 36.5 57 28.8C57 20.8 51.8 16.9 41.7 16.9Z M20.5 57.1V83H43.7C54.4 83 60 78.7 60 70C60 61.3 54 57.1 43.6 57.1Z"/>
+</g>
+<g transform="translate(86.2 0)">
+<path fill-rule="evenodd" d="M70.5 68.5H19.6C20.3 80.3 26.9 86.7 36.9 86.7C44 86.7 48.2 83.6 50.6 77.7L69.7 80.8C65.5 94.3 53.7 101.9 36.7 101.9C13.5 101.9 0 86.4 0 63.1C0 39.1 14.8 23.5 35.9 23.5C58.1 23.5 70.6 38.4 70.6 63.5Z M19.7 55.6H51C50.3 45.2 44.1 38.7 35.6 38.7C26.6 38.7 20.6 44.9 19.7 55.6Z"/>
+</g>
+<g transform="translate(164.6 0)">
+<path fill-rule="evenodd" d="M0 25.3H18.7V35.5C23.8 27.5 32.3 23.5 42 23.5C59.1 23.5 67.6 33.9 67.6 51.5V100H47.7V56.9C47.7 45.3 44.3 40 35.1 40C25.6 40 19.9 47.1 19.9 58.2V100H0Z"/>
+</g>
+<g transform="translate(238.3 0)">
+<path fill-rule="evenodd" d="M69.8 47.6L50.7 51.4C49.1 43.2 44.2 39.4 36.2 39.4C26.3 39.4 20.3 46.6 20.3 62.1C20.3 78.5 26.5 85.9 36.6 85.9C44.8 85.9 49.7 81 51.5 72L70.7 75.6C67.4 92.7 55.2 101.9 36 101.9C13.8 101.9 0 87 0 62.6C0 38.5 14.4 23.5 36.6 23.5C54.3 23.5 66.6 31.7 69.8 47.6Z"/>
+</g>
+<g transform="translate(315 0)">
+<path fill-rule="evenodd" d="M0 0H19.9V34.3C23.8 27.5 32.3 23.5 42 23.5C59.1 23.5 67.6 33.9 67.6 51.5V100H47.7V56.9C47.7 45.3 44.3 40 35.1 40C25.6 40 19.9 47.1 19.9 58.2V100H0Z"/>
+</g>
+<g transform="translate(392.6 0)">
+<path fill-rule="evenodd" d="M0 0H20.8V39.3H60V0H80.8V100H60V57.4H20.8V100H0Z"/>
+</g>
+<g transform="translate(483 0) translate(67.6 125.3) rotate(180)">
+<path fill-rule="evenodd" d="M0 25.3H18.7V35.5C23.8 27.5 32.3 23.5 42 23.5C59.1 23.5 67.6 33.9 67.6 51.5V100H47.7V56.9C47.7 45.3 44.3 40 35.1 40C25.6 40 19.9 47.1 19.9 58.2V100H0Z"/>
+</g>
+<g transform="translate(559.2 0)">
+<path fill-rule="evenodd" d="M0 0H19.9V34.7C24.9 27.7 32.6 23.5 42.4 23.5C60.4 23.5 73.9 38 73.9 62.8C73.9 87.4 60.5 101.9 42.1 101.9C32.3 101.9 24.1 97.4 18.9 89.9V100H0Z M19.3 62.4C19.3 77.6 26.3 85.4 36.5 85.4C47.1 85.4 53.6 77.4 53.6 62.7C53.6 48.1 47.1 40.1 36.5 40.1C26.2 40.1 19.3 48 19.3 62.4Z"/>
+</g>
+</g>
+</g></g></svg>
+  <span class="origin"><i></i>GitHub Pages <span> / </span> 旧链接已变更</span>
+</header>
+<main>
+  <section class="intro">
+    <svg class="wave" aria-hidden="true" viewBox="0 0 888 380" preserveAspectRatio="none"><defs>
+<pattern id="dots" patternUnits="userSpaceOnUse" width="20" height="20"><circle cx="2" cy="2" r="1.3" fill="currentColor" opacity=".19"/></pattern>
+<linearGradient id="spectrum" x1="0" x2="1"><stop stop-color="var(--red)" stop-opacity="0"/><stop offset=".21" stop-color="var(--red)" stop-opacity=".60"/><stop offset=".62" stop-color="var(--red)"/><stop offset="1" stop-color="var(--red)" stop-opacity=".54"/></linearGradient>
+<linearGradient id="soft"><stop stop-color="white" stop-opacity="0"/><stop offset=".48" stop-color="white"/></linearGradient>
+<mask id="fade"><rect width="920" height="400" fill="url(#soft)"/></mask>
+</defs><path fill="url(#dots)" mask="url(#fade)" d="M0 0H920V400H0z"/>
+<g stroke="currentColor" stroke-width="1.3" opacity=".26"><path d="M483 0V400M733 0V400M225 73H920M125 316H920" stroke-dasharray="3 6"/></g>
+<g stroke="currentColor" stroke-width="1.6" opacity=".57"><path d="M478 73h10m-5 -5v10 M728 73h10m-5 -5v10 M478 316h10m-5 -5v10 M728 316h10m-5 -5v10"/></g>
+<g fill="none" stroke="url(#spectrum)" stroke-width="1.35">
+<path d="M0 305C22.3 305.4 86.4 308.3 124 307C161.6 305.7 176.2 303.8 209 298C241.8 292.2 267.3 294.8 306 275C344.7 255.2 378.1 224 424 188C469.9 152 513.7 71.9 561 75C608.3 78.1 646.3 182.5 687 205C727.7 227.5 746.9 222.1 787 200C827.1 177.9 887.9 103.2 910 82"/>
+<path d="M0 303.9C22.3 304.1 86.4 306.6 124 305C161.6 303.5 175.8 300.7 209 295.3C242.2 289.8 269.2 294 308.2 274.8C347.3 255.6 380.1 224.5 425.8 188.6C471.5 152.7 515.1 72.2 562.2 75.5C609.2 78.8 646.9 185 687.3 207.1C727.7 229.3 746.7 221 786.8 198.5C826.9 176.1 887.8 103.4 910 82.5"/>
+<path d="M0 302.8C22.3 302.9 86.4 304.9 124 303.1C161.6 301.2 175.4 297.6 209 292.5C242.6 287.4 271.1 293.3 310.5 274.7C349.8 256.1 382.1 224.8 427.6 189.2C473.1 153.5 516.5 73 563.3 76.6C610.1 80.2 647.4 187.6 687.6 209.3C727.8 231 746.6 219.8 786.6 197C826.7 174.3 887.8 103.5 910 83"/>
+<path d="M0 301.7C22.3 301.6 86.4 303.3 124 301.1C161.6 299 175 294.6 209 289.8C243 285 273 292.4 312.7 274.4C352.4 256.4 384.1 225.1 429.4 189.8C474.8 154.4 518 74.2 564.5 78.1C611 82 647.9 190.3 687.9 211.4C727.8 232.6 746.4 218.6 786.4 195.6C826.4 172.5 887.8 103.6 910 83.4"/>
+<path d="M0 300.6C22.3 300.4 86.4 301.6 124 299.2C161.6 296.7 174.6 291.6 209 287C243.4 282.5 274.9 291.5 315 274.1C355 256.7 386.1 225.3 431.2 190.4C476.4 155.4 519.4 75.8 565.7 80C611.9 84.2 648.4 193 688.1 213.6C727.8 234.1 746.3 217.4 786.2 194.1C826.2 170.8 887.7 103.7 910 83.9"/>
+<path d="M0 299.5C22.3 299.1 86.4 300 124 297.2C161.6 294.5 174.2 288.5 209 284.3C243.8 280.1 276.9 290.6 317.2 273.8C357.5 257 388.1 225.5 433 191C478 156.5 520.9 77.8 566.8 82.2C612.8 86.7 649 195.8 688.4 215.7C727.9 235.6 746.2 216.3 786 192.6C825.9 169 887.7 103.9 910 84.4"/>
+<path d="M0 298.4C22.3 297.9 86.4 298.3 124 295.3C161.6 292.3 173.8 285.5 209 281.6C244.2 277.6 278.8 289.5 319.4 273.3C360.1 257.1 390.1 225.5 434.9 191.6C479.6 157.6 522.3 80 568 84.8C613.7 89.5 649.5 198.7 688.7 217.9C727.9 237 746 215.1 785.9 191.1C825.7 167.2 887.7 104 910 84.9"/>
+<path d="M0 297.3C22.3 296.6 86.4 296.7 124 293.3C161.6 290 173.4 282.6 209 278.8C244.6 275.1 280.7 288.3 321.7 272.7C362.6 257.1 392.1 225.5 436.7 192.2C481.2 158.9 523.7 82.6 569.2 87.6C614.6 92.6 650 201.6 689 220C728 238.4 745.9 213.9 785.7 189.7C825.4 165.4 887.6 104.1 910 85.3"/>
+<path d="M0 296.2C22.3 295.4 86.4 295 124 291.4C161.6 287.8 173 279.6 209 276.1C245 272.6 282.6 286.9 323.9 271.9C365.2 256.9 394.1 225.4 438.5 192.8C482.8 160.1 525.2 85.4 570.3 90.7C615.5 96 650.6 204.6 689.3 222.1C728 239.7 745.7 212.7 785.5 188.2C825.2 163.7 887.6 104.2 910 85.8"/>
+<path d="M0 295.1C22.3 294.1 86.4 293.4 124 289.4C161.6 285.5 172.6 276.7 209 273.4C245.4 270 284.5 285.4 326.1 271C367.8 256.6 396.1 225.2 440.3 193.4C484.4 161.5 526.6 88.5 571.5 94.1C616.4 99.6 651.1 207.6 689.6 224.3C728.1 241 745.6 211.6 785.3 186.7C825 161.9 887.6 104.4 910 86.3"/>
+<path d="M0 294C22.3 292.9 86.4 291.7 124 287.5C161.6 283.3 172.2 273.8 209 270.6C245.8 267.4 286.4 283.7 328.4 269.9C370.3 256.1 398.1 224.9 442.1 194C486.1 163 528.1 91.8 572.7 97.7C617.3 103.5 651.6 210.7 689.9 226.4C728.1 242.2 745.5 210.4 785.1 185.2C824.7 160.1 887.5 104.5 910 86.8"/>
+<path d="M0 293C22.3 291.6 86.4 290 124 285.5C161.6 281 171.8 270.9 209 267.9C246.2 264.8 288.3 281.7 330.6 268.5C372.9 255.3 400.1 224.6 443.9 194.5C487.7 164.5 529.5 95.4 573.8 101.5C618.2 107.7 652.1 213.8 690.1 228.6C728.1 243.4 745.3 209.2 784.9 183.8C824.5 158.3 887.5 104.6 910 87.2"/>
+<path d="M0 291.9C22.3 290.4 86.4 288.4 124 283.6C161.6 278.8 171.4 268.1 209 265.1C246.6 262.2 290.2 279.6 332.9 267C375.5 254.4 402.1 224.2 445.7 195.1C489.3 166.1 531 99.2 575 105.6C619 112 652.7 216.9 690.4 230.7C728.2 244.5 745.2 208 784.7 182.3C824.2 156.5 887.4 104.7 910 87.7"/>
+<path d="M0 290.8C22.3 289.1 86.4 286.7 124 281.6C161.6 276.5 171 265.4 209 262.4C247 259.5 292.2 277.2 335.1 265.2C378 253.2 404.1 223.7 447.5 195.7C490.9 167.8 532.4 103.3 576.2 110C619.9 116.6 653.2 220.1 690.7 232.9C728.2 245.6 745.1 206.8 784.5 180.8C824 154.8 887.4 104.9 910 88.2"/>
+<path d="M0 289.7C22.3 287.9 86.4 285.1 124 279.7C161.6 274.3 170.6 262.6 209 259.7C247.4 256.7 294.1 274.6 337.3 263.2C380.6 251.8 406.1 223.1 449.3 196.3C492.5 169.6 533.8 107.5 577.3 114.5C620.8 121.5 653.7 223.3 691 235C728.3 246.7 744.9 205.7 784.3 179.3C823.8 153 887.4 105 910 88.7"/>
+<path d="M0 288.6C22.3 286.6 86.4 283.4 124 277.7C161.6 272 170.2 259.9 209 256.9C247.8 253.9 296 271.8 339.6 261C383.2 250.2 408.1 222.4 451.1 196.9C494.2 171.4 535.3 112 578.5 119.3C621.7 126.5 654.3 226.6 691.3 237.1C728.3 247.7 744.8 204.5 784.1 177.9C823.5 151.2 887.3 105.1 910 89.1"/>
+<path d="M0 287.5C22.3 285.4 86.4 281.8 124 275.8C161.6 269.8 169.8 257.3 209 254.2C248.2 251.1 297.9 268.6 341.8 258.4C385.7 248.2 410.1 221.7 453 197.5C495.8 173.4 536.7 116.7 579.7 124.2C622.6 131.7 654.8 229.9 691.6 239.3C728.3 248.7 744.6 203.3 784 176.4C823.3 149.4 887.3 105.2 910 89.6"/>
+<path d="M0 286.4C22.3 284.1 86.4 280.1 124 273.8C161.6 267.5 169.4 254.7 209 251.5C248.6 248.2 299.8 265.2 344 255.6C388.3 246 412.1 220.8 454.8 198.1C497.4 175.4 538.2 121.6 580.8 129.4C623.5 137.2 655.3 233.2 691.9 241.4C728.4 249.6 744.5 202.1 783.8 174.9C823 147.7 887.3 105.4 910 90.1"/>
+<path d="M0 285.3C22.3 282.9 86.4 278.4 124 271.9C161.6 265.3 169 252.2 209 248.7C249 245.2 301.7 261.5 346.3 252.5C390.8 243.5 414.1 219.9 456.6 198.7C499 177.5 539.6 126.7 582 134.8C624.4 142.9 655.9 236.6 692.1 243.6C728.4 250.5 744.4 201 783.6 173.4C822.8 145.9 887.2 105.5 910 90.6"/>
+<path d="M0 284.2C22.3 281.6 86.4 276.8 124 269.9C161.6 263 168.6 249.7 209 246C249.4 242.2 303.6 257.5 348.5 249.1C393.4 240.7 416.1 218.9 458.4 199.3C500.6 179.7 541 132 583.2 140.4C625.3 148.7 656.4 240 692.4 245.7C728.5 251.4 744.2 199.8 783.4 172C822.5 144.1 887.2 105.6 910 91"/>
+<path d="M0 283.1C22.3 280.4 86.4 275.1 124 268C161.6 260.8 168.2 247.3 209 243.2C249.8 239.2 305.5 253.3 350.8 245.5C396 237.7 418.1 217.8 460.2 199.9C502.2 182 542.5 137.5 584.3 146.1C626.2 154.8 656.9 243.5 692.7 247.9C728.5 252.2 744.1 198.6 783.2 170.5C822.3 142.3 887.2 105.7 910 91.5"/>
+<path d="M0 282C22.3 279.1 86.4 273.5 124 266C161.6 258.5 167.8 244.9 209 240.5C250.2 236.1 307.5 248.7 353 241.5C398.5 234.3 420.1 216.6 462 200.5C503.9 184.4 543.9 143.2 585.5 152.1C627.1 161 657.5 247 693 250C728.5 253 743.9 197.4 783 169C822.1 140.6 887.1 105.9 910 92"/>
+<path d="M0 280.9C22.3 277.9 86.4 271.8 124 264C161.6 256.3 167.4 242.6 209 237.8C250.6 232.9 309.4 243.8 355.2 237.2C401.1 230.6 422.2 215.3 463.8 201.1C505.5 186.9 545.4 149.1 586.7 158.3C628 167.5 658 250.5 693.3 252.1C728.6 253.8 743.8 196.3 782.8 167.5C821.8 138.8 887.1 106 910 92.5"/>
+<path d="M0 279.8C22.3 276.6 86.4 270.2 124 262.1C161.6 254 167 240.3 209 235C251 229.7 311.3 238.7 357.5 232.7C403.7 226.7 424.2 213.9 465.6 201.7C507.1 189.4 546.8 155.1 587.8 164.6C628.9 174.1 658.5 254 693.6 254.3C728.6 254.5 743.7 195.1 782.6 166C821.6 137 887.1 106.1 910 93"/>
+<path d="M0 278.7C22.3 275.4 86.4 268.5 124 260.1C161.6 251.8 166.6 238.1 209 232.3C251.4 226.5 313.2 233.2 359.7 227.8C406.2 222.4 426.2 212.5 467.4 202.3C508.7 192.1 548.2 161.4 589 171.1C629.8 180.9 659 257.6 693.9 256.4C728.7 255.3 743.5 193.9 782.4 164.6C821.3 135.2 887 106.2 910 93.4"/>
+<path d="M0 277.6C22.3 274.1 86.4 266.8 124 258.2C161.6 249.5 166.2 235.9 209 229.5C251.8 223.2 315.1 227.5 362 222.7C408.8 217.9 428.2 211 469.2 202.9C510.3 194.8 549.7 167.8 590.2 177.8C630.6 187.8 659.6 261.2 694.1 258.6C728.7 255.9 743.4 192.7 782.2 163.1C821.1 133.5 887 106.4 910 93.9"/>
+<path d="M0 276.5C22.3 272.9 86.4 265.2 124 256.2C161.6 247.3 165.8 233.8 209 226.8C252.2 219.8 317 221.4 364.2 217.2C411.4 213 430.2 209.3 471 203.5C511.9 197.6 551.1 174.4 591.3 184.7C631.5 195 660.1 264.9 694.4 260.7C728.8 256.6 743.2 191.6 782 161.6C820.9 131.7 887 106.5 910 94.4"/>
+<path d="M0 275.4C22.3 271.6 86.4 263.5 124 254.3C161.6 245 165.4 231.8 209 224.1C252.6 216.4 318.9 215.1 366.4 211.5C413.9 207.9 432.2 207.6 472.9 204.1C513.6 200.5 552.6 181.2 592.5 191.7C632.4 202.3 660.6 268.5 694.7 262.9C728.8 257.2 743.1 190.4 781.9 160.1C820.6 129.9 886.9 106.6 910 94.9"/>
+<path d="M0 274.3C22.3 270.4 86.4 261.9 124 252.3C161.6 242.8 165 229.8 209 221.3C253 212.9 320.8 208.6 368.7 205.6C416.5 202.6 434.2 205.9 474.7 204.7C515.2 203.5 554 188.1 593.7 199C633.3 209.8 661.2 272.3 695 265C728.8 257.7 743 189.2 781.7 158.7C820.4 128.1 886.9 106.7 910 95.3"/>
+<path d="M0 273.2C22.3 269.1 86.4 260.2 124 250.4C161.6 240.5 164.6 227.8 209 218.6C253.4 209.4 322.8 201.7 370.9 199.3C419.1 196.9 436.2 204 476.5 205.3C516.8 206.5 555.4 195.2 594.8 206.3C634.2 217.5 661.7 276 695.3 267.1C728.9 258.3 742.8 188 781.5 157.2C820.1 126.4 886.9 106.9 910 95.8"/>
+<path d="M0 272.1C22.3 267.9 86.4 258.6 124 248.4C161.6 238.3 164.2 225.9 209 215.9C253.8 205.9 324.7 194.7 373.1 192.9C421.6 191.1 438.2 202.1 478.3 205.9C518.4 209.6 556.9 202.5 596 213.9C635.1 225.3 662.2 279.8 695.6 269.3C728.9 258.8 742.7 186.9 781.3 155.7C819.9 124.6 886.8 107 910 96.3"/>
+<path d="M0 271C22.3 266.6 86.4 256.9 124 246.5C161.6 236 163.8 224 209 213.1C254.2 202.3 326.6 187.4 375.4 186.2C424.2 185 440.2 200.1 480.1 206.5C520 212.8 558.3 209.9 597.2 221.6C636 233.3 662.8 283.6 695.9 271.4C729 259.3 742.5 185.7 781.1 154.2C819.6 122.8 886.8 107.1 910 96.8"/>
+<path d="M0 270C22.3 265.4 86.4 255.2 124 244.5C161.6 233.8 163.3 222.1 209 210.4C254.7 198.6 328.5 179.8 377.6 179.2C426.7 178.6 442.2 198 481.9 207C521.6 216.1 559.8 217.5 598.3 229.5C636.9 241.5 663.3 287.4 696.1 273.6C729 259.8 742.4 184.5 780.9 152.8C819.4 121 886.8 107.2 910 97.2"/>
+<path d="M0 268.9C22.3 264.1 86.4 253.6 124 242.6C161.6 231.6 162.9 220.3 209 207.6C255.1 195 330.4 172.1 379.9 172.1C429.3 172.1 444.2 195.9 483.7 207.6C523.2 219.4 561.2 225.3 599.5 237.6C637.8 249.8 663.8 291.2 696.4 275.7C729 260.2 742.3 183.3 780.7 151.3C819.2 119.2 886.7 107.4 910 97.7"/>
+<path d="M0 267.8C22.3 262.9 86.4 251.9 124 240.6C161.6 229.3 162.5 218.6 209 204.9C255.5 191.3 332.3 164.2 382.1 164.8C431.9 165.4 446.2 193.7 485.5 208.2C524.9 222.8 562.7 233.2 600.7 245.8C638.7 258.3 664.3 295.1 696.7 277.9C729.1 260.6 742.1 182.1 780.5 149.8C818.9 117.5 886.7 107.5 910 98.2"/>
+<path d="M0 266.7C22.3 261.6 86.4 250.3 124 238.7C161.6 227.1 162.1 216.8 209 202.2C255.9 187.5 334.2 156.1 384.3 157.3C434.4 158.5 448.2 191.4 487.3 208.8C526.5 226.3 564.1 241.3 601.8 254.1C639.6 266.9 664.9 299 697 280C729.1 261 742 181 780.3 148.3C818.7 115.7 886.7 107.6 910 98.7"/>
+<path d="M0 265.6C22.3 260.4 86.4 248.6 124 236.7C161.6 224.8 161.7 215.1 209 199.4C256.3 183.8 336.1 147.9 386.6 149.7C437 151.5 450.2 189.1 489.1 209.4C528.1 229.8 565.5 249.6 603 262.7C640.5 275.7 665.4 303 697.3 282.1C729.2 261.3 741.9 179.8 780.1 146.9C818.4 113.9 886.6 107.7 910 99.1"/>
+<path d="M0 264.5C22.3 259.1 86.4 247 124 234.8C161.6 222.6 161.3 213.4 209 196.7C256.7 180 338.1 139.6 388.8 142C439.6 144.4 452.2 186.7 491 210C529.7 233.3 567 258 604.2 271.3C641.4 284.7 665.9 307 697.6 284.3C729.2 261.6 741.7 178.6 780 145.4C818.2 112.1 886.6 107.9 910 99.6"/>
+<path d="M0 263.4C22.3 257.9 86.4 245.3 124 232.8C161.6 220.3 160.9 211.7 209 194C257.1 176.2 340 131.1 391 134.1C442.1 137.1 454.2 184.3 492.8 210.6C531.3 236.9 568.4 266.5 605.3 280.2C642.3 293.8 666.5 311 697.9 286.4C729.3 261.9 741.6 177.4 779.8 143.9C817.9 110.4 886.6 108 910 100.1"/>
+<path d="M0 262.3C22.3 256.6 86.4 243.7 124 230.9C161.6 218.1 160.5 210.1 209 191.2C257.5 172.4 341.9 122.6 393.3 126.2C444.7 129.8 456.2 181.9 494.6 211.2C532.9 240.6 569.9 275.2 606.5 289.1C643.1 303.1 667 315 698.1 288.6C729.3 262.2 741.4 176.3 779.6 142.4C817.7 108.6 886.5 108.1 910 100.6"/>
+<path d="M0 261.2C22.3 255.4 86.4 242 124 228.9C161.6 215.8 160.1 208.4 209 188.5C257.9 168.5 343.8 113.9 395.5 118.1C447.3 122.3 458.2 179.4 496.4 211.8C534.6 244.2 571.3 284.1 607.7 298.3C644 312.5 667.5 319 698.4 290.7C729.3 262.4 741.3 175.1 779.4 141C817.5 106.8 886.5 108.2 910 101"/>
+<path d="M0 260.1C22.3 254.1 86.4 240.3 124 227C161.6 213.6 159.7 206.8 209 185.7C258.3 164.7 345.7 105.3 397.8 110.1C449.8 114.9 460.2 176.9 498.2 212.4C536.2 248 572.7 293.1 608.8 307.6C644.9 322 668 323.1 698.7 292.9C729.4 262.6 741.2 173.9 779.2 139.5C817.2 105 886.5 108.4 910 101.5"/>
+<path d="M0 259C22.3 252.9 86.4 238.7 124 225C161.6 211.3 159.3 205.1 209 183C258.7 160.9 347.6 96.6 400 102C452.4 107.4 462.2 174.3 500 213C537.8 251.7 574.2 302.2 610 317C645.8 331.8 668.6 327.2 699 295C729.4 262.8 741 172.7 779 138C817 103.3 886.4 108.5 910 102"/>
+</g>
+<circle cx="561" cy="75" r="16" fill="var(--paper)" stroke="var(--red)" stroke-width="1.5"/><circle cx="561" cy="75" r="10" fill="var(--red)"/>
+<circle cx="400" cy="102" r="11" fill="var(--paper)" stroke="var(--red)" stroke-width="1.5"/><circle cx="400" cy="102" r="5" fill="var(--red)"/>
+<circle cx="610" cy="317" r="11" fill="var(--paper)" stroke="var(--red)" stroke-width="1.5"/><circle cx="610" cy="317" r="5" fill="var(--red)"/></svg>
+    <div class="hello">
+      <p class="kicker">BENCHHUB.WIKI</p>
+      <h1>评测已迁至新站<span>。</span></h1>
+      <p>新的基准、报告和模型成绩都在官网。<br>如果你在旧站收藏过基准，可以把它们一起带过去。</p>
+    </div>
+  </section>
+  <div class="cards">
+  <section class="card" aria-labelledby="local-title">
+    <div class="cap"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v17l-6-4-6 4z"/></svg> 旧站 · 原浏览器</div>
+    <h2 id="local-title">导出我的收藏</h2>
+    <p>请用当初收藏基准的设备和浏览器打开本页。点击预览后才会读取收藏，原记录保留在本机。</p>
+    <div class="actions">
+      <button id="preview" class="button" type="button" aria-controls="result" aria-expanded="false" hidden>预览旧收藏</button>
+      <button id="hide" type="button" hidden>收起并清空预览</button>
+    </div>
+    <noscript><p>预览和导出需要 JavaScript。请在原浏览器启用脚本并重新打开旧站，暂时不要清除浏览数据。</p></noscript>
+    <p id="status" role="status" aria-live="polite" aria-atomic="true"></p>
+    <section id="result" aria-labelledby="part" hidden>
+      <div class="batch">
+        <h3 id="part" tabindex="-1"></h3>
+        <div class="steps" id="steps">
+          <button id="prev" type="button">上一批</button>
+          <button id="next" type="button">下一批</button>
+        </div>
+      </div>
+      <ol id="ids" tabindex="0" aria-label="本批基准编号"></ol>
+      <div class="actions"><button class="primary" id="download" type="button">导出这批 JSON</button></div>
+      <p class="note" id="note" role="status"></p>
+    </section>
+    <p class="note">每份 JSON 最多 500 项，仅包含基准编号。请妥善保存文件，避免公开阅读偏好。</p>
+  </section>
+  <aside aria-labelledby="move-title">
+    <div class="cap"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-6 6-6 12 0 18 6-6 6-12 0-18Z"/></svg> 新站 · benchhub.wiki</div>
+    <h2 id="move-title">在官网继续探索</h2>
+    <p>请先登录并完成成年与协议确认。已有导出文件？在「我的收藏」里选择「导入旧站收藏」。</p>
+    <div class="actions">
+      <a class="button destination" href="https://benchhub.wiki/" rel="noreferrer">前往 BenchHub 官网 <span aria-hidden="true">↗</span></a>
+    </div>
+    <p class="note">官网无法自动读取旧站收藏。点「预览并核对」才会发送编号，确认后合并。导入失败可按编号查找并重新收藏。</p>
+  </aside>
+  </div>
+</main>
+<footer>
+  <nav aria-label="其他入口">
+    <a href="https://github.com/maxwell-orange/benchhub" rel="noreferrer">项目仓库 ↗</a>
+    <a href="https://benchhub.wiki/terms" rel="noreferrer">用户协议</a>
+    <a href="https://benchhub.wiki/privacy" rel="noreferrer">隐私政策</a>
+    <a href="https://benchhub.wiki/contact" rel="noreferrer">私密联系</a>
+  </nav>
+  <p>运营与联系　maxwell · 备用邮箱 maxwellsyc@gmail.com<br>请勿发送证件、验证码或收藏文件。</p>
+</footer>
+<script>(() => {
+  'use strict';
+  const byId = id => document.getElementById(id);
+  const preview = byId('preview');
+  const hide = byId('hide');
+  const result = byId('result');
+  const status = byId('status');
+  const note = byId('note');
+  const list = byId('ids');
+  const size = 500;
+  let ids = [];
+  let part = 0;
+
+  function reset() {
+    ids = [];
+    part = 0;
+    list.replaceChildren();
+    byId('part').textContent = '';
+    status.textContent = '';
+    note.textContent = '';
+    result.hidden = true;
+    hide.hidden = true;
+    preview.textContent = '预览旧收藏';
+    preview.setAttribute('aria-expanded', 'false');
+  }
+
+  function current() {
+    return ids.slice(part * size, (part + 1) * size);
+  }
+
+  function render() {
+    const batch = current();
+    const total = Math.ceil(ids.length / size);
+    byId('part').textContent = '第 ' + (part + 1) + ' / ' + total + ' 批 · ' + batch.length + ' 项';
+    byId('steps').hidden = total === 1;
+    byId('prev').disabled = part === 0;
+    byId('next').disabled = part + 1 >= total;
+    list.start = part * size + 1;
+    list.replaceChildren(...batch.map(id => {
+      const li = document.createElement('li');
+      li.textContent = id;
+      return li;
+    }));
+    list.scrollTop = 0;
+    byId('download').textContent = '导出第 ' + (part + 1) + ' 批 JSON';
+    note.textContent = '导出当前预览的编号。若原记录有变化，请重新读取。';
+  }
+
+  function inspect() {
+    reset();
+    // GitHub Pages projects can share an origin. Never scan other keys or paths.
+    if (location.origin !== 'https://maxwell-orange.github.io' ||
+        !location.pathname.startsWith('/benchhub/') || window.top !== window.self) {
+      status.textContent = '此处无法读取原站收藏。请在原设备和浏览器中直接打开旧站入口。';
+      return;
+    }
+    let raw;
+    try {
+      raw = localStorage.getItem('benchhub.saved');
+    } catch {
+      status.textContent = '浏览器不允许读取本机收藏。请检查存储设置，原记录未改动。';
+      return;
+    }
+    let saved;
+    try {
+      saved = raw === null ? [] : JSON.parse(raw);
+      if (!Array.isArray(saved)) throw new TypeError();
+    } catch {
+      status.textContent = '旧收藏格式无法识别。请保留原记录，勿公开发送文件。';
+      return;
+    }
+    if (!saved.length) {
+      status.textContent = '此浏览器没有旧站收藏。请核对设备、浏览器和使用的个人资料。';
+      return;
+    }
+    const seen = new Set();
+    let invalid = 0;
+    for (const id of saved) {
+      if (typeof id !== 'string' || !/^[a-z0-9-]{1,160}$/.test(id)) {
+        invalid++;
+        continue;
+      }
+      seen.add(id);
+    }
+    ids = Array.from(seen);
+    if (!ids.length) {
+      status.textContent = '没有符合格式的基准编号。原记录已保留。';
+      return;
+    }
+    status.textContent = '可导出 ' + ids.length + ' 项，重复 ' + (saved.length - invalid - ids.length) +
+      ' 项，跳过 ' + invalid + ' 项。仅检查编号格式，是否仍收录以官网为准。';
+    result.hidden = false;
+    hide.hidden = false;
+    preview.textContent = '重新读取';
+    preview.setAttribute('aria-expanded', 'true');
+    render();
+  }
+
+  function download() {
+    const batch = current();
+    if (!batch.length || result.hidden) return;
+    const data = JSON.stringify({format: 'benchhub-pages-favorites-v1', ids: batch});
+    let url;
+    try {
+      url = URL.createObjectURL(new Blob([data], {type: 'application/json'}));
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'benchhub-pages-favorites-' + (part + 1) + '-of-' + Math.ceil(ids.length / size) + '.json';
+      document.body.append(a);
+      try { a.click(); } finally { a.remove(); }
+      note.textContent = '已请求下载第 ' + (part + 1) + ' 批。请在下载列表中确认文件已保存。';
+    } catch {
+      note.textContent = '无法开始下载。可重试或手动记录上方编号，原记录未改动。';
+    } finally {
+      if (url) setTimeout(() => URL.revokeObjectURL(url), 30000);
+    }
+  }
+
+  function change(delta) {
+    const next = part + delta;
+    if (next < 0 || next * size >= ids.length) return;
+    part = next;
+    render();
+    byId('part').focus();
+  }
+
+  preview.hidden = false;
+  preview.addEventListener('click', inspect);
+  hide.addEventListener('click', () => { reset(); preview.focus(); });
+  byId('prev').addEventListener('click', () => change(-1));
+  byId('next').addEventListener('click', () => change(1));
+  byId('download').addEventListener('click', download);
+  window.addEventListener('pagehide', reset);
+})();</script>
+</body>
+</html>
