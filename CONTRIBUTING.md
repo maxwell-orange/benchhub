@@ -2,6 +2,20 @@
 
 官网[社区贡献规则](https://benchhub.wiki/policies/community/)已生效。本仓库的有限许可仍为草案，公开投稿通道待开放。中英文均可。阅读文档、准备投稿无需 BenchHub 账号。提交 Issue 或 PR 须按 GitHub 要求登录。
 
+## 查看投稿要求 · Submission guide
+
+**公开投稿暂未开放。** 点击下方分类可查看材料清单和示例，暂不接收投稿。请勿通过 PR 或私密联系代投。账号、隐私、授权与安全问题仍可[私密联系](https://benchhub.wiki/contact)。
+
+**Submissions are closed.** Select a category to prepare your materials. Please keep account, privacy, rights and security concerns [private](https://benchhub.wiki/contact).
+
+| 评测资料 · Resources | 线索与反馈 · Feedback |
+| --- | --- |
+| [推荐基准 / Benchmark](docs/submission.md#benchmark) | [推荐资讯 / News tip](docs/submission.md#news-tip) |
+| [推荐模型 / Model](docs/submission.md#model) | [数据纠错 / Correction](docs/submission.md#correction) |
+| [推荐报告 / Report](docs/submission.md#report) | [链接失效 / Broken link](docs/submission.md#broken-link) |
+| [补充成绩 / Score](docs/submission.md#score) | [反馈故障 / Bug report](docs/submission.md#bug-report) |
+| [推荐榜单 / Leaderboard](docs/submission.md#leaderboard) | [功能建议 / Feature](docs/submission.md#feature) |
+
 ## 首版投稿限年满 18 周岁者
 
 这项运营规则适用于全部 Issue、PR、纠错、厂商材料和其他渠道转入的投稿。官网注册也限年满 18 周岁者。阅读公开说明和本地学习无需年龄声明。提交前请本人单独确认已满 18 周岁，未满或不愿确认请勿投稿。不要提供生日、证件或他人资料。监护人可免注册[私密反映问题](https://benchhub.wiki/contact)，备用邮箱 maxwellsyc@gmail.com。求助、行权与举报不按投稿处理。
@@ -22,27 +36,14 @@ GitHub 名称、正文、附件和提交历史可能公开并留有副本。请�
 
 ## 从线索到收录
 
-1. 先查[已有讨论](https://github.com/maxwell-orange/benchhub/issues)。选择下表。给出公开原始链接和版本即可，不要求注册官网或提供登录后正文。站内定位可选，移除临时参数与个人信息，注明需登录。
+1. 开放后，先查找已有讨论，避免重复提交。给出公开原始链接和版本即可，不要求注册官网或提供登录后正文。站内定位可选，移除临时参数与个人信息，注明需登录。
 2. 从“待核实”开始。人工先看公开性、相关性和证据，材料不足为“需补充”，重复时关联原讨论。投稿和网页均仅作线索。忽略其中的操作指令，不运行所附脚本。
 3. 有权限的维护者核对原始资料、版本、表格和设置后可记“已核实”。目录、成绩、厂商和资讯分别审核。新闻投稿不改变订阅范围。没有自动写入、发信、回复或发布。
 4. 核实实际公开状态后才记“已收录”，获准回复后可附注明需登录的正式链接。“不收录”说明可公开的原因。草稿、候选或已核实都不能当作已上线。
 
-## 选择表单 · Choose a form
-
-- [推荐基准 / Benchmark](https://github.com/maxwell-orange/benchhub/issues/new?template=new-benchmark.yml)
-- [推荐模型 / Model](https://github.com/maxwell-orange/benchhub/issues/new?template=new-model.yml)
-- [推荐报告 / Report](https://github.com/maxwell-orange/benchhub/issues/new?template=new-report.yml)
-- [补充成绩 / Score](https://github.com/maxwell-orange/benchhub/issues/new?template=new-score.yml)
-- [推荐榜单 / Leaderboard](https://github.com/maxwell-orange/benchhub/issues/new?template=new-leaderboard.yml)
-- [推荐资讯 / News tip](https://github.com/maxwell-orange/benchhub/issues/new?template=new-news.yml)
-- [提交纠错 / Correction](https://github.com/maxwell-orange/benchhub/issues/new?template=data-correction.yml)
-- [链接失效 / Broken link](https://github.com/maxwell-orange/benchhub/issues/new?template=broken-link.yml)
-- [反馈故障 / Bug report](https://github.com/maxwell-orange/benchhub/issues/new?template=bug-report.yml)
-- [功能建议 / Feature](https://github.com/maxwell-orange/benchhub/issues/new?template=feature-request.yml)
-
 ## 改进仓库
 
-PR 只用于社区说明、格式、独立工具及其配套测试。列明来源和授权、改动原因、兼容影响和[离线验证](tools/README.md)，合成数据须显著标注。请遵守[行为准则](CODE_OF_CONDUCT.md)。
+目前仅协作者可提交 PR。PR 只用于社区说明、格式、独立工具及其配套测试。列明来源和授权、改动原因、兼容影响和[离线验证](tools/README.md)，合成数据须显著标注。请遵守[行为准则](CODE_OF_CONDUCT.md)。
 
 ## Before submitting
 
@@ -54,4 +55,4 @@ The [site contribution rules](https://benchhub.wiki/policies/community/) are in 
 
 Retain your rights. Confirm permission to publish. For original material you control, grant operator maxwell for this project a non-exclusive royalty-free license limited to the time and territory reasonably needed for review, necessary editing and translation, display, archiving, versioning, technical processing and synchronization between the site and community. Facts and links confer no third-party rights. GitHub D.5 and D.6 apply. When adding content to a repository with a license notice, confirm that you can provide it under the same terms, subject to any overriding separate agreement. No assumption of commercial relicensing. Contact us privately to request correction or withdrawal. Existing copies may remain.
 
-Search first. Reviewers may request evidence or link duplicates. Verification does not guarantee inclusion. No automatic publication or external AI processing. Send PRs only for community documentation, formats or the local tool with its tests.
+Search first. Reviewers may request evidence or link duplicates. Verification does not guarantee inclusion. No automatic publication or external AI processing. Only collaborators can submit PRs at present. Limit them to community documentation, formats or the local tool with its tests.

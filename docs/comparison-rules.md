@@ -16,4 +16,4 @@
 
 Groups help navigation. Keep all evidence for ties, including different settings. Compute left minus right only for distinct configurations with finite values in the same original row. Read direction separately. Never rank or subtract across reports.
 
-[方法总览](methodology.md) · [公开纠错 / Correct](https://github.com/maxwell-orange/benchhub/issues/new?template=data-correction.yml) · [私密反馈 / Private](https://benchhub.wiki/contact)
+[方法总览](methodology.md) · [查看纠错要求 / Correction guide](submission.md#correction) · [私密反馈 / Private](https://benchhub.wiki/contact)

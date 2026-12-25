@@ -16,4 +16,4 @@
 
 Confirm the original publisher, task, first release and evaluation protocol. Keep collection dates distinct. Group related editions, retain historical context and investigate dead links. Obtain access from the original source.
 
-[方法总览](methodology.md) · [公开纠错 / Correct](https://github.com/maxwell-orange/benchhub/issues/new?template=data-correction.yml) · [私密反馈 / Private](https://benchhub.wiki/contact)
+[方法总览](methodology.md) · [查看纠错要求 / Correction guide](submission.md#correction) · [私密反馈 / Private](https://benchhub.wiki/contact)

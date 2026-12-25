@@ -49,7 +49,7 @@
 | 模型或报告 | 完整型号、发布日期和原文 | [模型](examples/model.json) · [报告](examples/report.json) |
 | 成绩或纠错 | 表号、行列、指标、单位和测试条件 | [成绩](examples/score.json) · [复核流程](docs/report-review.md) |
 
-[投稿指南与十类表单](CONTRIBUTING.md) · [字段规范](docs/submission.md) · [常见问题](docs/faq.md)
+[十类投稿要求与示例](CONTRIBUTING.md) · [字段规范](docs/submission.md) · [常见问题](docs/faq.md)
 
 公开投稿限年满 18 周岁者，需登录 GitHub。投稿通道待开放，当前可先准备材料。账号、隐私、授权或[安全问题](SECURITY.md)请用[私密联系](https://benchhub.wiki/contact)，请勿在 Issue 中上传个人资料或收藏文件。
 

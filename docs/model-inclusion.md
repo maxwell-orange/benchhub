@@ -20,4 +20,4 @@
 
 Keep snapshots, precision, tools and budgets separate. Usual review thresholds are three series, two skill areas and two URLs with recent evidence in a three-month window. Verify provider evidence within two calendar months. Coverage gain informs ordering. Human review distinguishes current, historical and watch entries. Six months without recent evidence prompts archive review, preserving results.
 
-[方法总览](methodology.md) · [公开纠错 / Correct](https://github.com/maxwell-orange/benchhub/issues/new?template=data-correction.yml) · [私密反馈 / Private](https://benchhub.wiki/contact)
+[方法总览](methodology.md) · [查看纠错要求 / Correction guide](submission.md#correction) · [私密反馈 / Private](https://benchhub.wiki/contact)

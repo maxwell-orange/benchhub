@@ -18,6 +18,6 @@
 
 ## Community participation
 
-Read community materials without a BenchHub account. Submissions have not opened yet. Submissions have not opened yet. To submit here, sign in to GitHub and separately confirm you are 18 or older. A public source and version suffice. Validation cannot confirm accuracy or publication. Keep privacy issues private.
+Read community materials without a BenchHub account. Submissions have not opened yet. To submit here, sign in to GitHub and separately confirm you are 18 or older. A public source and version suffice. Validation cannot confirm accuracy or publication. Keep privacy issues private.
 
-[方法总览](methodology.md) · [公开纠错 / Correct](https://github.com/maxwell-orange/benchhub/issues/new?template=data-correction.yml) · [私密反馈 / Private](https://benchhub.wiki/contact)
+[方法总览](methodology.md) · [查看纠错要求 / Correction guide](submission.md#correction) · [私密反馈 / Private](https://benchhub.wiki/contact)

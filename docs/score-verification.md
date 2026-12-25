@@ -16,4 +16,4 @@
 
 Supply edition, table, row, column, footnotes, metric, unit, direction and settings. Zero is valid. Missing and excluded results stay distinct and receive no score. Report conflicts for review.
 
-[方法总览](methodology.md) · [公开纠错 / Correct](https://github.com/maxwell-orange/benchhub/issues/new?template=data-correction.yml) · [私密反馈 / Private](https://benchhub.wiki/contact)
+[方法总览](methodology.md) · [查看纠错要求 / Correction guide](submission.md#correction) · [私密反馈 / Private](https://benchhub.wiki/contact)

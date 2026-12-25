@@ -28,4 +28,4 @@
 
 Use the snapshot month and preceding two calendar months. Weights are 1, 0.7 and 0.4, adjusted for collection, revision and uncertain provenance. Keep the highest per normalized URL. Require a best weight of at least 0.35 and either two focus vendors in one row plus two URLs, or three vendors in one row. Activity reflects published evidence, never traffic.
 
-[方法总览](methodology.md) · [公开纠错 / Correct](https://github.com/maxwell-orange/benchhub/issues/new?template=data-correction.yml) · [私密反馈 / Private](https://benchhub.wiki/contact)
+[方法总览](methodology.md) · [查看纠错要求 / Correction guide](submission.md#correction) · [私密反馈 / Private](https://benchhub.wiki/contact)

@@ -49,7 +49,7 @@ A public source, an exact version and a table reference help reviewers reproduce
 | Model or report | Full model ID, publication date and primary source | [Model](examples/model.json) · [Report](examples/report.json) |
 | Score or correction | Table, row, column, metric, units and conditions | [Score](examples/score.json) · [Review process](docs/report-review.md) |
 
-[Contribution guide and ten forms](CONTRIBUTING.md) · [Fields](docs/submission.md) · [FAQ](docs/faq.md)
+[Submission requirements and examples](CONTRIBUTING.md) · [Fields](docs/submission.md) · [FAQ](docs/faq.md)
 
 Public submissions require a GitHub account and are limited to people aged 18 or older. Submissions have not opened yet. Use [private contact](https://benchhub.wiki/contact) for account, privacy, rights or [security concerns](SECURITY.md). Keep personal details and saved-item files out of public issues.
 

@@ -14,4 +14,4 @@
 
 Distinguish peer-reviewed versions, preprints, model cards, vendor reports, leaderboard snapshots and independent tests. Record table identifiers and dates. News is a lead, never automatic evidence or a new feed.
 
-[方法总览](methodology.md) · [公开纠错 / Correct](https://github.com/maxwell-orange/benchhub/issues/new?template=data-correction.yml) · [私密反馈 / Private](https://benchhub.wiki/contact)
+[方法总览](methodology.md) · [查看纠错要求 / Correction guide](submission.md#correction) · [私密反馈 / Private](https://benchhub.wiki/contact)
