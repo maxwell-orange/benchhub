@@ -3,6 +3,13 @@
   <img alt="BenchHub · AI Evaluation Community" src="assets/cover-en.svg" width="100%">
 </picture></a></p>
 
+<table align="center">
+  <tr>
+    <td align="center" width="50%"><a href="https://benchhub.wiki/"><strong>Main site ↗</strong></a><br><sub>Compare models on BenchHub</sub></td>
+    <td align="center" width="50%"><a href="https://maxwell-orange.github.io/Easy-Bench/"><strong>AI tutorials ↗</strong></a><br><sub>Easy Bench lessons in Chinese</sub></td>
+  </tr>
+</table>
+
 <p align="center">
   <a href="https://benchhub.wiki/explore"><strong>Benchmarks</strong></a> ·
   <a href="https://benchhub.wiki/reports">Reports</a> ·
@@ -14,7 +21,7 @@
 
 **Trace a score to its original table.** BenchHub helps Chinese-speaking readers find AI benchmarks, compare model results and check the exact version, tools and test conditions behind each number.
 
-> [Catalog snapshot](https://benchhub.wiki/overview) · 25 Dec 2026　 **2,665** benchmark families · **2,195** reports · **26,487** scores
+> [Catalog snapshot](https://benchhub.wiki/overview) · 25 Dec 2026　 **2,746** benchmark families · **[3,016 evaluation reports](https://benchhub.wiki/reports)** · **33,811** scores
 
 The evaluation site requires sign-in, confirmation that you are 18 or older and acceptance of the user agreement. You can read this repository and run the tools without a BenchHub account.
 

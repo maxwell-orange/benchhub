@@ -3,6 +3,13 @@
   <img alt="BenchHub · AI 评测中文社区" src="assets/cover-zh.svg" width="100%">
 </picture></a></p>
 
+<table align="center">
+  <tr>
+    <td align="center" width="50%"><a href="https://benchhub.wiki/"><strong>进入官网 ↗</strong></a><br><sub>BenchHub · 查基准、比成绩</sub></td>
+    <td align="center" width="50%"><a href="https://maxwell-orange.github.io/Easy-Bench/"><strong>AI 评测教学 ↗</strong></a><br><sub>Easy Bench · 从零学评测</sub></td>
+  </tr>
+</table>
+
 <p align="center">
   <a href="https://benchhub.wiki/explore"><strong>基准检索</strong></a> ·
   <a href="https://benchhub.wiki/reports">评测报告</a> ·
@@ -14,7 +21,7 @@
 
 **读懂一项评测，先找到分数所在的那张表。** BenchHub 帮你查找基准、对照不同模型的成绩，再回到原始报告核对版本、工具和测试条件。
 
-> 2026 年 12 月 25 日的[收录快照](https://benchhub.wiki/overview)　 **2,665** 个基准系列 · **2,195** 份报告 · **26,487** 条成绩
+> 2026 年 12 月 25 日的[收录快照](https://benchhub.wiki/overview)　 **2,746** 个基准系列 · **[3,016 份评测报告](https://benchhub.wiki/reports)** · **33,811** 条成绩
 
 官网评测内容需登录、确认年满 18 岁并接受用户协议。在这里阅读方法、查看示例和运行校验工具，无需 BenchHub 账号。
 
