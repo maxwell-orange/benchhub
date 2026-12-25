@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 私密联系 / Private contact
+    url: https://benchhub.wiki/contact
+    about: 监护人、账号、隐私、授权和安全 / Guardians, accounts, privacy, rights and security
+  - name: 投稿指南 / Contributions
+    url: https://github.com/maxwell-orange/benchhub/blob/main/CONTRIBUTING.md
+    about: 仅限年满 18 周岁者投稿 / Submissions for ages 18+ only
+  - name: 常见问题 / FAQ
+    url: https://github.com/maxwell-orange/benchhub/blob/main/docs/faq.md
+    about: 证据与纠错 / Evidence and corrections

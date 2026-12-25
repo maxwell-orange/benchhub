@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "kind": "benchmark",
+  "synthetic": true,
+  "name": "Fictional Lantern Bench",
+  "version": "v1",
+  "purpose": "Synthetic pattern matching",
+  "publisher": "Fictional Lantern Lab",
+  "access": "application",
+  "source_url": "https://example.org/fictional-benchmark"
+}

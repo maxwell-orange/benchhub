@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "kind": "score",
+  "synthetic": true,
+  "benchmark": "Fictional Lantern Bench",
+  "benchmark_version": "v1",
+  "model": "Fictional Elm 1 Preview",
+  "metric": "Accuracy",
+  "value": 84,
+  "unit": "percent",
+  "direction": "higher",
+  "source_location": "Table 2, row A, column 3",
+  "evaluation_setting": "zero-shot, synthetic puzzle set A",
+  "tools_enabled": false,
+  "reasoning_budget": null,
+  "source_url": "https://example.org/fictional-report"
+}

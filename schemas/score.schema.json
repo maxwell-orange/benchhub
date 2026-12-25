@@ -1,0 +1,188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BenchHub score 1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "kind": {
+      "const": "score"
+    },
+    "synthetic": {
+      "type": "boolean"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://(?:[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?\\.)+[A-Za-z]{2,63}(?:/[^\\s?#\\\\]*)?$",
+      "maxLength": 2048
+    },
+    "benchmark": {
+      "type": "string",
+      "pattern": "\\S",
+      "maxLength": 500
+    },
+    "benchmark_version": {
+      "type": "string",
+      "pattern": "\\S",
+      "maxLength": 500
+    },
+    "model": {
+      "type": "string",
+      "pattern": "\\S",
+      "maxLength": 500
+    },
+    "metric": {
+      "type": "string",
+      "pattern": "\\S",
+      "maxLength": 500
+    },
+    "value": {
+      "type": "number"
+    },
+    "unit": {
+      "enum": [
+        "percent",
+        "ratio",
+        "elo",
+        "signed_points",
+        "seconds",
+        "milliseconds",
+        "points10"
+      ]
+    },
+    "direction": {
+      "enum": [
+        "higher",
+        "lower"
+      ]
+    },
+    "source_location": {
+      "type": "string",
+      "pattern": "\\S",
+      "maxLength": 500
+    },
+    "evaluation_setting": {
+      "type": "string",
+      "pattern": "\\S",
+      "maxLength": 500
+    },
+    "tools_enabled": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "reasoning_budget": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "\\S",
+      "maxLength": 150
+    }
+  },
+  "required": [
+    "schema_version",
+    "kind",
+    "benchmark",
+    "benchmark_version",
+    "model",
+    "metric",
+    "value",
+    "unit",
+    "direction",
+    "source_location",
+    "evaluation_setting",
+    "tools_enabled",
+    "reasoning_budget",
+    "source_url"
+  ],
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "unit": {
+            "const": "percent"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "value": {
+            "minimum": 0,
+            "maximum": 100
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "unit": {
+            "const": "ratio"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "value": {
+            "minimum": 0,
+            "maximum": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "unit": {
+            "const": "seconds"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "value": {
+            "minimum": 0
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "unit": {
+            "const": "milliseconds"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "value": {
+            "minimum": 0
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "unit": {
+            "const": "points10"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "value": {
+            "minimum": 0,
+            "maximum": 10
+          }
+        }
+      }
+    }
+  ]
+}

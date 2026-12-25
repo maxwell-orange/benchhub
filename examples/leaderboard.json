@@ -1,0 +1,11 @@
+{
+  "schema_version": "1.0",
+  "kind": "leaderboard",
+  "synthetic": true,
+  "name": "Fictional Lantern Board",
+  "organizer": "Fictional Lantern Lab",
+  "scope": "Synthetic patterns, edition 1",
+  "protocol": "Exact match, zero-shot",
+  "observed": "2025-05-02",
+  "source_url": "https://example.org/fictional-leaderboard"
+}

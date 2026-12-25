@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="216" viewBox="0 0 1080 216" role="img" aria-label="Fictional accuracy example, 84% and 80%">
+<title>Fictional example · Accuracy · Table 2</title>
+<rect width="1080" height="216" fill="#191d22" rx="22"/>
+<g font-family="Consolas,Menlo,monospace" font-weight="600" font-size="21" fill="#bdc3ce">
+<text x="42" y="46">TABLE 02   /   ACCURACY</text><text text-anchor="end" x="1034" y="46" letter-spacing="2">EXAMPLE</text>
+<path stroke="#373a41" stroke-width="2" d="M42 68H1038"/>
+</g>
+<g fill="#373a41"><rect x="136" y="99" width="760" height="21" rx="5"/><rect x="136" y="155" width="760" height="21" rx="5"/></g>
+<rect x="136" y="99" width="638.4" height="21" rx="5" fill="#ff6844"/><rect x="136" y="155" width="608" height="21" rx="5" fill="#99aaa8"/>
+<path fill="none" d="M774.4 120v18H744v16" stroke="#ff6844" stroke-width="1.7" stroke-dasharray="3 3"/>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="34" font-weight="700"><text fill="#faf8f4" x="50" y="121">A</text><text fill="#faf8f4" x="50" y="178">B</text><text fill="#ff6844" x="1030" y="121" text-anchor="end">84%</text><text fill="#faf8f4" x="1030" y="178" text-anchor="end">80%</text></g>
+</svg>

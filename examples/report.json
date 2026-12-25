@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0",
+  "kind": "report",
+  "synthetic": true,
+  "title": "Fictional Lantern Trials",
+  "publisher": "Fictional Lantern Lab",
+  "version": "rev1",
+  "source_location": "Table 2, row A, column 3",
+  "source_url": "https://example.org/fictional-report"
+}

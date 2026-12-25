@@ -1,0 +1,50 @@
+name: 功能建议 / Feature
+description: 功能建议 · Feature · 公开 / Public · 中文 or English
+title: '[功能建议] '
+body:
+  - type: markdown
+    attributes:
+      value: |-
+        **年满 18 周岁方可投稿（含纠错与厂商投稿）。** 请本人单独确认，未满 18 周岁或不愿确认请勿提交。不要提供生日或证件。未确认的投稿不予受理。监护人可通过下方私密渠道反映问题，无需注册。备用邮箱 maxwellsyc@gmail.com。
+
+        **Submissions are for adults aged 18 or older, including corrections and vendor submissions.** Confirm personally or stop here. Omit birth dates and identity documents. Unconfirmed submissions will be declined. Guardians may report privately without registering. Backup contact maxwellsyc@gmail.com.
+
+        **GitHub 名称、正文和附件可能公开。提交不代表收录。** 支持中英文。请勿提交个人邮箱、账号信息、密钥、未公开报告、完整数据集、受限题目或未经授权材料。账号、隐私、授权和安全问题请用[私密联系](https://benchhub.wiki/contact)。只填公开原始链接，或移除个人信息及临时参数的站内链接并标注“需登录”。无需 BenchHub 账号，可用公开来源与版本替代定位。不要粘贴受限正文、未脱敏截图或凭证。
+
+        **GitHub name, text and attachments may be public. No guarantee of inclusion.** No personal email, account details, secrets, private reports, datasets, restricted questions or unauthorized material. Use public sources with versions or sanitized site links marked sign-in required. No BenchHub account needed. For sensitive issues use [private contact](https://benchhub.wiki/contact).
+
+        先读[贡献规则 / Contribution terms](https://github.com/maxwell-orange/benchhub/blob/main/CONTRIBUTING.md)。仅对自有原创部分授予核验、必要编辑和翻译、展示、归档、版本保存及官网与社区同步所需的非独占许可。保留原权利，事实和链接不转让第三方权利。You retain rights and grant limited non-exclusive permission for review, editing, translation, display, archiving and site/community synchronization of your original work only. No third-party rights transfer.
+  - type: checkboxes
+    id: adult
+    attributes:
+      label: 投稿年龄确认 / Submission age
+      options:
+        - label: 我确认本人已年满 18 周岁 / I confirm I am at least 18 years old.
+          required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: 使用场景 / Scenario
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 遇到的困难 / Difficulty
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 期望结果 / Desired outcome
+    validations:
+      required: true
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: 投稿确认 / Confirmation
+      options:
+        - label: 已了解公开性并核对提交权限 / I understand visibility and have permission to submit.
+          required: true
+        - label: 已阅读贡献规则并同意其中适用的原创贡献授权 / I accept the applicable contribution terms for my own work.
+          required: true
