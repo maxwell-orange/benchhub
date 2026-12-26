@@ -3,69 +3,71 @@
   <img alt="BenchHub · AI 评测中文社区" src="assets/cover-zh.svg" width="100%">
 </picture></a></p>
 
-<p align="center"><a href="https://benchhub.wiki/"><img src="assets/site-zh.svg" width="50%" alt="进入 BenchHub 官网"></a><a href="https://maxwell-orange.github.io/Easy-Bench/"><img src="assets/learn-zh.svg" width="50%" alt="AI 评测教学 · Easy Bench"></a></p>
+<h3 align="center">
+  <a href="https://benchhub.wiki/">进入官网&nbsp;↗︎</a>&nbsp; · &nbsp;<a href="https://maxwell-orange.github.io/Easy-Bench/">AI&nbsp;评测教学&nbsp;↗︎</a>
+</h3>
+
+<p align="center">查基准，读报告，追溯分数&ensp;·&ensp;<a href="README_EN.md">English</a></p>
+
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" width="280"><h2>2,746</h2>基准系列<br><br></td>
+      <td align="center" width="280"><h2>3,016</h2>评测报告<br><br></td>
+      <td align="center" width="280"><h2>33,811</h2>模型成绩<br><br></td>
+    </tr>
+  </table>
+  <p><sub><a href="https://benchhub.wiki/overview">收录快照</a> · 2026 年 12 月 25 日</sub></p>
+</div>
 
 <p align="center">
-  <a href="https://benchhub.wiki/explore" title="基准检索">基准</a> ·
-  <a href="https://benchhub.wiki/reports" title="评测报告">报告</a> ·
-  <a href="https://benchhub.wiki/news/" title="评测资讯">资讯</a> ·
-  <a href="https://benchhub.wiki/compare" title="模型对比">对比</a> ·
-  <a href="https://github.com/maxwell-orange/benchhub/issues/new/choose" title="我要投稿">投稿</a> ·
-  <a href="README_EN.md" title="English">English</a>
+  <a href="https://benchhub.wiki/explore">基准</a> ·
+  <a href="https://benchhub.wiki/reports">报告</a> ·
+  <a href="https://benchhub.wiki/news/">资讯</a> ·
+  <a href="https://benchhub.wiki/compare">对比</a> ·
+  <a href="https://github.com/maxwell-orange/benchhub/issues/new/choose">投稿</a>
 </p>
 
-<p align="center">
-  <strong>2,746</strong> 基准系列 · <strong>3,016</strong> 报告 · <strong>33,811</strong> 成绩<br>
-  <sub><a href="https://benchhub.wiki/overview">收录快照 · 2026 年 12 月 25 日</a></sub>
-</p>
+## 从哪里开始？
 
-**比较模型成绩，先看原表。** 用 BenchHub 找到每个分数的出处，核对基准版本、工具和测试条件。
+- **[模型检索](https://benchhub.wiki/models)**　按完整型号查评测和成绩。
+- **[模型对比](https://benchhub.wiki/compare)**　筛选同表成绩，核对测试条件。
+- **[厂商模型榜](https://benchhub.wiki/vendors)**　对照最新型号和官方旗舰。
+- **[榜单导航](https://benchhub.wiki/leaderboards)**　按评测方向找到原始榜单。
 
-官网评测内容需登录、确认年满 18 岁并接受用户协议。阅读本仓库、运行校验工具无需账号。
+第一次读评测？从 [Easy Bench](https://maxwell-orange.github.io/Easy-Bench/) 入门，或跟着[原文对照教学](https://benchhub.wiki/reports/how-to-read)读一篇报告。
 
-## 你想查什么？
-
-| 从这里开始 | 下一步 |
-| --- | --- |
-| [这款模型测过哪些题？](https://benchhub.wiki/models) | 输入完整型号，按能力筛选，打开对应基准查看原表。 |
-| [哪两个分数可以直接比较？](https://benchhub.wiki/compare) | 选择型号，筛选同表结果，点分数查看原始条件。 |
-| [厂商刚发布了什么？](https://benchhub.wiki/vendors) | 分开查看近期型号和官方旗舰，从定位依据回到厂商原文。 |
-| [还能去哪里看榜单？](https://benchhub.wiki/leaderboards) | 按方向浏览榜单，打开外部原站或关联的站内基准。 |
-
-第一次读评测？从[原文对照教学](https://benchhub.wiki/reports/how-to-read)开始，或阅读独立教程 [Easy Bench ↗](https://maxwell-orange.github.io/Easy-Bench/)。
+> 阅读本仓库、运行校验工具无需账号。访问官网评测内容需登录、确认年满 18 岁并接受用户协议。
 
 ## 84% 和 80%，能直接比较吗？
 
-<p align="center"><a href="examples/score.json"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/evidence-dark.svg">
-  <img alt="虚构示例，同表同条件下，模型 A 准确率 84%，模型 B 为 80%。" src="assets/evidence.svg" width="100%">
-</picture></a></p>
+这组**虚构成绩**来自同一份报告的表 2。两个模型使用同一版题集和零样本提示，都没有调用工具。
 
-这是一组**虚构成绩**。两个模型使用同一版题集、相同提示方式，都没有调用工具。原表给出的准确率相差 **4 个百分点**。如果其中一个模型允许搜索，就需要把工具设置单独标明，读者才能判断两次测试是否可比。
+| 模型 A | 模型 B | 准确率差距 |
+| :---: | :---: | :---: |
+| **84%** | **80%** | 4 个百分点 |
 
-[查看这条示例的字段](examples/score.json) · [如何核对分数](docs/score-verification.md) · [多报告比较规则](docs/comparison-rules.md)
+在相同条件下，可以直接比较准确率。如果只有 A 能联网搜索，就需要注明工具差异，并重新判断两次测试是否可比。
+
+[查看成绩示例](examples/score.json) · [如何核对分数](docs/score-verification.md) · [多报告比较规则](docs/comparison-rules.md)
 
 ## 一起完善评测资料
 
-发现一项遗漏，或想纠正一个分数？一份公开原文、一个明确版本和具体的表号，往往比一整张截图更方便核实。
+**[选择投稿表单 ↗︎](https://github.com/maxwell-orange/benchhub/issues/new/choose)** · [投稿说明](CONTRIBUTING.md) · [字段](docs/submission.md) · [常见问题](docs/faq.md)
 
-| 我想提供 | 建议附上 | 查看示例 |
-| --- | --- | --- |
-| 新基准或榜单 | 官方入口、任务和版本 | [基准](examples/benchmark.json) · [榜单](examples/leaderboard.json) |
-| 模型或报告 | 完整型号、发布日期和原文 | [模型](examples/model.json) · [报告](examples/report.json) |
-| 成绩或纠错 | 表号、行列、指标、单位和测试条件 | [成绩](examples/score.json) · [复核流程](docs/report-review.md) |
+- **[基准](examples/benchmark.json)或[榜单](examples/leaderboard.json)**　附上官方入口、评测任务和版本。
+- **[模型](examples/model.json)或[报告](examples/report.json)**　写明完整型号、发布日期和原文链接。
+- **[成绩](examples/score.json)或纠错**　标注表号、行列、指标、单位和测试条件，方便维护者[复核](docs/report-review.md)。
 
-**[选择投稿表单](https://github.com/maxwell-orange/benchhub/issues/new/choose)** · [十类投稿要求与示例](CONTRIBUTING.md) · [字段规范](docs/submission.md) · [常见问题](docs/faq.md)
+十类投稿均已开放。投稿须年满 18 岁并登录 GitHub。内容公开，维护者会在收录前人工核实。
 
-公开投稿限年满 18 周岁者，需登录 GitHub。十类表单均已开放。内容公开，收录前由维护者人工核实。账号、隐私、授权或[安全问题](SECURITY.md)请用[私密联系](https://benchhub.wiki/contact)，请勿在 Issue 中上传个人资料或收藏文件。
+账号、隐私、授权或[安全问题](SECURITY.md)请用[私密联系](https://benchhub.wiki/contact)。请勿在公开 Issue 中上传个人资料或收藏文件。
 
 ### 本地校验
 
 在仓库根目录用 Python 3.10 或更新版本运行以下命令。校验器只用标准库，在本机检查示例字段。证据与来源仍需人工复核。
 
-```sh
-python tools/validate-submission.py examples/score.json
-```
+`python tools/validate-submission.py examples/score.json`
 
 [校验器说明](tools/README.md) · [成绩字段定义](schemas/score.schema.json)
 
