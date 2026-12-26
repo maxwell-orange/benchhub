@@ -9,6 +9,10 @@
 
 <p align="center">查基准，读报告，追溯分数&ensp;·&ensp;<a href="README_EN.md">English</a></p>
 
+<p align="center">
+  <a href="https://www.bilibili.com/video/BV1hCSJzEErV/" title="大模型怎么个个都排第一？我做了个能查回原表的网站"><strong>▶︎&nbsp;大模型怎么个个都排第一？</strong></a>&nbsp; <sub>B&nbsp;站 · 03:57</sub>
+</p>
+
 <div align="center">
   <table>
     <tr>

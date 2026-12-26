@@ -9,6 +9,10 @@
 
 <p align="center">Compare scores. Verify sources. · <a href="README.md">中文</a></p>
 
+<p align="center">
+  <a href="https://www.bilibili.com/video/BV1hCSJzEErV/" title="Watch on Bilibili — Why does every model rank first? How I built BenchHub to trace scores back to their original tables"><strong>▶︎&nbsp;Why is every model #1?</strong></a>&nbsp; <sub>Chinese · 03:57</sub>
+</p>
+
 <div align="center">
   <table>
     <tr>
