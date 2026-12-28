@@ -17,12 +17,12 @@
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="280"><h3>2,857</h3>Benchmark<br>families<br><br></td>
-      <td align="center" width="280"><h3>6,038</h3>Report<br>records<br><br></td>
-      <td align="center" width="280"><h3>123,828</h3>Model<br>scores<br><br></td>
+      <td align="center" width="280"><h3>2,873</h3>Benchmark<br>families<br><br></td>
+      <td align="center" width="280"><h3>6,073</h3>Report<br>records<br><br></td>
+      <td align="center" width="280"><h3>124,615</h3>Model<br>scores<br><br></td>
     </tr>
   </table>
-  <p><sub><a href="https://benchhub.wiki/overview">Catalog snapshot</a> · 28 Dec 2026 · 2,900 source URLs</sub></p>
+  <p><sub><a href="https://benchhub.wiki/overview">Catalog snapshot</a> · 29 Dec 2026 · 2,907 source URLs</sub></p>
 </div>
 <!-- benchhub:stats:end -->
 
