@@ -13,16 +13,18 @@
   <a href="https://www.bilibili.com/video/BV1hCSJzEErV/" title="Watch on Bilibili — Why does every model rank first? How I built BenchHub to trace scores back to their original tables"><strong>▶︎&nbsp;Why is every model #1?</strong></a>&nbsp; <sub>Chinese · 03:57</sub>
 </p>
 
+<!-- benchhub:stats:start -->
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="280"><h3>2,746</h3>Benchmark<br>families<br><br></td>
-      <td align="center" width="280"><h3>3,016</h3>Report<br>records<br><br></td>
-      <td align="center" width="280"><h3>33,811</h3>Model<br>scores<br><br></td>
+      <td align="center" width="280"><h3>2,857</h3>Benchmark<br>families<br><br></td>
+      <td align="center" width="280"><h3>6,038</h3>Report<br>records<br><br></td>
+      <td align="center" width="280"><h3>123,828</h3>Model<br>scores<br><br></td>
     </tr>
   </table>
-  <p><sub><a href="https://benchhub.wiki/overview">Catalog snapshot</a> · 25 Dec 2026</sub></p>
+  <p><sub><a href="https://benchhub.wiki/overview">Catalog snapshot</a> · 28 Dec 2026 · 2,900 source URLs</sub></p>
 </div>
+<!-- benchhub:stats:end -->
 
 <p align="center">
   <a href="https://benchhub.wiki/explore">Benchmarks</a> ·

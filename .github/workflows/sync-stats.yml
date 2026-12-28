@@ -1,0 +1,52 @@
+name: Sync BenchHub statistics
+
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+
+permissions: {}
+concurrency:
+  group: benchhub-community-stats
+  cancel-in-progress: false
+
+jobs:
+  statistics:
+    if: github.repository == 'maxwell-orange/benchhub' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - name: Read public main
+        run: |
+          set -euo pipefail
+          git init -q -b main
+          git config core.autocrlf false
+          git remote add origin https://github.com/maxwell-orange/benchhub.git
+          git fetch --no-tags --depth=1 origin refs/heads/main
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          git checkout -q --detach FETCH_HEAD
+      - name: Fetch published statistics
+        run: python3 -B tools/sync_stats.py fetch "$RUNNER_TEMP/benchhub-stats.json"
+      - name: Render README statistics
+        run: python3 -B tools/sync_stats.py render "$RUNNER_TEMP/benchhub-stats.json"
+      - name: Verify staged scope and publication
+        run: |
+          set -euo pipefail
+          python3 -B tools/sync_stats.py verify "$RUNNER_TEMP/benchhub-stats.json"
+          if git diff --cached --quiet --exit-code; then
+            echo "README statistics already match." >> "$GITHUB_STEP_SUMMARY"
+          else
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'docs: refresh published BenchHub statistics'
+            echo "CHANGED=yes" >> "$GITHUB_ENV"
+          fi
+      - name: Push statistics to main
+        if: env.CHANGED == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GIT_TERMINAL_PROMPT: '0'
+        run: |
+          set -euo pipefail
+          git -c credential.helper= -c 'credential.https://github.com.helper=!gh auth git-credential' push origin HEAD:refs/heads/main
+          echo "Updated public README statistics at $(git rev-parse --short HEAD)." >> "$GITHUB_STEP_SUMMARY"

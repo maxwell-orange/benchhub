@@ -13,16 +13,18 @@
   <a href="https://www.bilibili.com/video/BV1hCSJzEErV/" title="大模型怎么个个都排第一？我做了个能查回原表的网站"><strong>▶︎&nbsp;大模型怎么个个都排第一？</strong></a>&nbsp; <sub>B&nbsp;站 · 03:57</sub>
 </p>
 
+<!-- benchhub:stats:start -->
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="280"><h2>2,746</h2>基准系列<br><br></td>
-      <td align="center" width="280"><h2>3,016</h2>评测报告<br><br></td>
-      <td align="center" width="280"><h2>33,811</h2>模型成绩<br><br></td>
+      <td align="center" width="280"><h2>2,857</h2>基准系列<br><br></td>
+      <td align="center" width="280"><h2>6,038</h2>报告记录<br><br></td>
+      <td align="center" width="280"><h2>123,828</h2>模型成绩<br><br></td>
     </tr>
   </table>
-  <p><sub><a href="https://benchhub.wiki/overview">收录快照</a> · 2026 年 12 月 25 日</sub></p>
+  <p><sub><a href="https://benchhub.wiki/overview">收录快照</a> · 2026 年 12 月 28 日 · 2,900 个来源链接</sub></p>
 </div>
+<!-- benchhub:stats:end -->
 
 <p align="center">
   <a href="https://benchhub.wiki/explore">基准</a> ·
