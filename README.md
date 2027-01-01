@@ -17,12 +17,12 @@
 <div align="center">
   <table>
     <tr>
-      <td align="center" width="280"><h2>2,959</h2>基准系列<br><br></td>
-      <td align="center" width="280"><h2>6,251</h2>报告记录<br><br></td>
-      <td align="center" width="280"><h2>136,816</h2>模型成绩<br><br></td>
+      <td align="center" width="280"><h2>2,977</h2>基准系列<br><br></td>
+      <td align="center" width="280"><h2>6,425</h2>报告记录<br><br></td>
+      <td align="center" width="280"><h2>141,147</h2>模型成绩<br><br></td>
     </tr>
   </table>
-  <p><sub><a href="https://benchhub.wiki/overview">收录快照</a> · 2027 年 1 月 1 日 · 2,976 个来源链接</sub></p>
+  <p><sub><a href="https://benchhub.wiki/overview">收录快照</a> · 2027 年 1 月 1 日 · 3,016 个来源链接</sub></p>
 </div>
 <!-- benchhub:stats:end -->
 
